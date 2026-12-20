@@ -1,0 +1,24 @@
+defindex	class	english	teams	picture
+41	weapon_knifegg	Knife		panorama/images/econ/weapons/base_weapons/weapon_knife_png.vtex_c
+42	weapon_knife	Knife	CT	panorama/images/econ/weapons/base_weapons/weapon_knife_png.vtex_c
+59	weapon_knife_t	Knife	T	panorama/images/econ/weapons/base_weapons/weapon_knife_t_png.vtex_c
+500	weapon_bayonet	Bayonet	TCT	panorama/images/econ/weapons/base_weapons/weapon_bayonet_png.vtex_c
+503	weapon_knife_css	Classic Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_css_png.vtex_c
+505	weapon_knife_flip	Flip Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_flip_png.vtex_c
+506	weapon_knife_gut	Gut Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_gut_png.vtex_c
+507	weapon_knife_karambit	Karambit	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_karambit_png.vtex_c
+508	weapon_knife_m9_bayonet	M9 Bayonet	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_m9_bayonet_png.vtex_c
+509	weapon_knife_tactical	Huntsman Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_tactical_png.vtex_c
+512	weapon_knife_falchion	Falchion Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_falchion_png.vtex_c
+514	weapon_knife_survival_bowie	Bowie Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_survival_bowie_png.vtex_c
+515	weapon_knife_butterfly	Butterfly Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_butterfly_png.vtex_c
+516	weapon_knife_push	Shadow Daggers	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_push_png.vtex_c
+517	weapon_knife_cord	Paracord Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_cord_png.vtex_c
+518	weapon_knife_canis	Survival Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_canis_png.vtex_c
+519	weapon_knife_ursus	Ursus Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_ursus_png.vtex_c
+520	weapon_knife_gypsy_jackknife	Navaja Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_gypsy_jackknife_png.vtex_c
+521	weapon_knife_outdoor	Nomad Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_outdoor_png.vtex_c
+522	weapon_knife_stiletto	Stiletto Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_stiletto_png.vtex_c
+523	weapon_knife_widowmaker	Talon Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_widowmaker_png.vtex_c
+525	weapon_knife_skeleton	Skeleton Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_skeleton_png.vtex_c
+526	weapon_knife_kukri	Kukri Knife	TCT	panorama/images/econ/weapons/base_weapons/weapon_knife_kukri_png.vtex_c

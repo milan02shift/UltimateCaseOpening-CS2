@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.ttf binary
+*.woff2 binary
+*.wav binary
+UCOWebsite/site/app/data/** linguist-generated
+UCOLoader/src/catalog/** linguist-generated
+UCOWebsite/site/public/assets/3d/** linguist-vendored

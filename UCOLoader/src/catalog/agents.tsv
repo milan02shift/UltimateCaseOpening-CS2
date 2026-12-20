@@ -1,0 +1,140 @@
+defindex	name	english	teams	rarity	kind	model	picture
+4613	customplayer_tm_professional_varf5	Bloody Darryl The Strapped | The Professionals	T	legendary	agent	agents/models/tm_professional/tm_professional_varf5.vmdl	panorama/images/econ/characters/customplayer_tm_professional_varf5_png.vtex_c
+4619	customplayer_ctm_st6_variantj	'Blueberries' Buckshot | NSWC SEAL	CT	mythical	agent	agents/models/ctm_st6/ctm_st6_variantj.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variantj_png.vtex_c
+4680	customplayer_ctm_st6_variantl	'Two Times' McCoy | TACP Cavalry	CT	legendary	agent	agents/models/ctm_st6/ctm_st6_variantl.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variantl_png.vtex_c
+4711	customplayer_ctm_swat_variante	Cmdr. Mae 'Dead Cold' Jamison | SWAT	CT	ancient	agent	agents/models/ctm_swat/ctm_swat_variante.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_variante_png.vtex_c
+4712	customplayer_ctm_swat_variantf	1st Lieutenant Farlow | SWAT	CT	legendary	agent	agents/models/ctm_swat/ctm_swat_variantf.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_variantf_png.vtex_c
+4713	customplayer_ctm_swat_variantg	John 'Van Healen' Kask | SWAT	CT	mythical	agent	agents/models/ctm_swat/ctm_swat_variantg.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_variantg_png.vtex_c
+4714	customplayer_ctm_swat_varianth	Bio-Haz Specialist | SWAT	CT	rare	agent	agents/models/ctm_swat/ctm_swat_varianth.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_varianth_png.vtex_c
+4715	customplayer_ctm_swat_varianti	Sergeant Bombson | SWAT	CT	mythical	agent	agents/models/ctm_swat/ctm_swat_varianti.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_varianti_png.vtex_c
+4716	customplayer_ctm_swat_variantj	Chem-Haz Specialist | SWAT	CT	rare	agent	agents/models/ctm_swat/ctm_swat_variantj.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_variantj_png.vtex_c
+4718	customplayer_tm_balkan_variantk	Rezan the Redshirt | Sabre	T	legendary	agent	agents/models/tm_balkan/tm_balkan_variantk.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_variantk_png.vtex_c
+4726	customplayer_tm_professional_varf	Sir Bloody Miami Darryl | The Professionals	T	ancient	agent	agents/models/tm_professional/tm_professional_varf.vmdl	panorama/images/econ/characters/customplayer_tm_professional_varf_png.vtex_c
+4727	customplayer_tm_professional_varg	Safecracker Voltzmann | The Professionals	T	legendary	agent	agents/models/tm_professional/tm_professional_varg.vmdl	panorama/images/econ/characters/customplayer_tm_professional_varg_png.vtex_c
+4728	customplayer_tm_professional_varh	Little Kev | The Professionals	T	mythical	agent	agents/models/tm_professional/tm_professional_varh.vmdl	panorama/images/econ/characters/customplayer_tm_professional_varh_png.vtex_c
+4730	customplayer_tm_professional_varj	Getaway Sally | The Professionals	T	mythical	agent	agents/models/tm_professional/tm_professional_varj.vmdl	panorama/images/econ/characters/customplayer_tm_professional_varj_png.vtex_c
+4732	customplayer_tm_professional_vari	Number K | The Professionals	T	legendary	agent	agents/models/tm_professional/tm_professional_vari.vmdl	panorama/images/econ/characters/customplayer_tm_professional_vari_png.vtex_c
+4733	customplayer_tm_professional_varf1	Sir Bloody Silent Darryl | The Professionals	T	ancient	agent	agents/models/tm_professional/tm_professional_varf1.vmdl	panorama/images/econ/characters/customplayer_tm_professional_varf1_png.vtex_c
+4734	customplayer_tm_professional_varf2	Sir Bloody Skullhead Darryl | The Professionals	T	ancient	agent	agents/models/tm_professional/tm_professional_varf2.vmdl	panorama/images/econ/characters/customplayer_tm_professional_varf2_png.vtex_c
+4735	customplayer_tm_professional_varf3	Sir Bloody Darryl Royale | The Professionals	T	ancient	agent	agents/models/tm_professional/tm_professional_varf3.vmdl	panorama/images/econ/characters/customplayer_tm_professional_varf3_png.vtex_c
+4736	customplayer_tm_professional_varf4	Sir Bloody Loudmouth Darryl | The Professionals	T	ancient	agent	agents/models/tm_professional/tm_professional_varf4.vmdl	panorama/images/econ/characters/customplayer_tm_professional_varf4_png.vtex_c
+4749	customplayer_ctm_gendarmerie_varianta	Sous-Lieutenant Medic | Gendarmerie Nationale	CT	mythical	agent	agents/models/ctm_gendarmerie/ctm_gendarmerie_varianta.vmdl	panorama/images/econ/characters/customplayer_ctm_gendarmerie_varianta_png.vtex_c
+4750	customplayer_ctm_gendarmerie_variantb	Chem-Haz Capitaine | Gendarmerie Nationale	CT	legendary	agent	agents/models/ctm_gendarmerie/ctm_gendarmerie_variantb.vmdl	panorama/images/econ/characters/customplayer_ctm_gendarmerie_variantb_png.vtex_c
+4751	customplayer_ctm_gendarmerie_variantc	Chef d'Escadron Rouchard | Gendarmerie Nationale	CT	ancient	agent	agents/models/ctm_gendarmerie/ctm_gendarmerie_variantc.vmdl	panorama/images/econ/characters/customplayer_ctm_gendarmerie_variantc_png.vtex_c
+4752	customplayer_ctm_gendarmerie_variantd	Aspirant | Gendarmerie Nationale	CT	rare	agent	agents/models/ctm_gendarmerie/ctm_gendarmerie_variantd.vmdl	panorama/images/econ/characters/customplayer_ctm_gendarmerie_variantd_png.vtex_c
+4753	customplayer_ctm_gendarmerie_variante	Officer Jacques Beltram | Gendarmerie Nationale	CT	mythical	agent	agents/models/ctm_gendarmerie/ctm_gendarmerie_variante.vmdl	panorama/images/econ/characters/customplayer_ctm_gendarmerie_variante_png.vtex_c
+4756	customplayer_ctm_swat_variantk	Lieutenant 'Tree Hugger' Farlow | SWAT	CT	mythical	agent	agents/models/ctm_swat/ctm_swat_variantk.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_variantk_png.vtex_c
+4757	customplayer_ctm_diver_varianta	Cmdr. Davida 'Goggles' Fernandez | SEAL Frogman	CT	ancient	agent	agents/models/ctm_diver/ctm_diver_varianta.vmdl	panorama/images/econ/characters/customplayer_ctm_diver_varianta_png.vtex_c
+4771	customplayer_ctm_diver_variantb	Cmdr. Frank 'Wet Sox' Baroud | SEAL Frogman	CT	ancient	agent	agents/models/ctm_diver/ctm_diver_variantb.vmdl	panorama/images/econ/characters/customplayer_ctm_diver_variantb_png.vtex_c
+4772	customplayer_ctm_diver_variantc	Lieutenant Rex Krikey | SEAL Frogman	CT	legendary	agent	agents/models/ctm_diver/ctm_diver_variantc.vmdl	panorama/images/econ/characters/customplayer_ctm_diver_variantc_png.vtex_c
+4773	customplayer_tm_jungle_raider_varianta	Elite Trapper Solman | Guerrilla Warfare	T	legendary	agent	agents/models/tm_jungle_raider/tm_jungle_raider_varianta.vmdl	panorama/images/econ/characters/customplayer_tm_jungle_raider_varianta_png.vtex_c
+4774	customplayer_tm_jungle_raider_variantb	Crasswater The Forgotten | Guerrilla Warfare	T	ancient	agent	agents/models/tm_jungle_raider/tm_jungle_raider_variantb.vmdl	panorama/images/econ/characters/customplayer_tm_jungle_raider_variantb_png.vtex_c
+4775	customplayer_tm_jungle_raider_variantc	Arno The Overgrown | Guerrilla Warfare	T	legendary	agent	agents/models/tm_jungle_raider/tm_jungle_raider_variantc.vmdl	panorama/images/econ/characters/customplayer_tm_jungle_raider_variantc_png.vtex_c
+4776	customplayer_tm_jungle_raider_variantd	Col. Mangos Dabisi | Guerrilla Warfare	T	mythical	agent	agents/models/tm_jungle_raider/tm_jungle_raider_variantd.vmdl	panorama/images/econ/characters/customplayer_tm_jungle_raider_variantd_png.vtex_c
+4777	customplayer_tm_jungle_raider_variante	Vypa Sista of the Revolution | Guerrilla Warfare	T	ancient	agent	agents/models/tm_jungle_raider/tm_jungle_raider_variante.vmdl	panorama/images/econ/characters/customplayer_tm_jungle_raider_variante_png.vtex_c
+4778	customplayer_tm_jungle_raider_variantf	Trapper Aggressor | Guerrilla Warfare	T	rare	agent	agents/models/tm_jungle_raider/tm_jungle_raider_variantf.vmdl	panorama/images/econ/characters/customplayer_tm_jungle_raider_variantf_png.vtex_c
+4780	customplayer_tm_jungle_raider_variantb2	'Medium Rare' Crasswater | Guerrilla Warfare	T	ancient	agent	agents/models/tm_jungle_raider/tm_jungle_raider_variantb2.vmdl	panorama/images/econ/characters/customplayer_tm_jungle_raider_variantb2_png.vtex_c
+4781	customplayer_tm_jungle_raider_variantf2	Trapper | Guerrilla Warfare	T	mythical	agent	agents/models/tm_jungle_raider/tm_jungle_raider_variantf2.vmdl	panorama/images/econ/characters/customplayer_tm_jungle_raider_variantf2_png.vtex_c
+5038	customplayer_tm_anarchist	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_anarchist_png.vtex_c
+5039	customplayer_tm_anarchist_varianta	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_anarchist_varianta_png.vtex_c
+5040	customplayer_tm_anarchist_variantb	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_anarchist_variantb_png.vtex_c
+5041	customplayer_tm_anarchist_variantc	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_anarchist_variantc_png.vtex_c
+5042	customplayer_tm_anarchist_variantd	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_anarchist_variantd_png.vtex_c
+5043	customplayer_tm_pirate	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_pirate_png.vtex_c
+5044	customplayer_tm_pirate_varianta	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_pirate_varianta_png.vtex_c
+5045	customplayer_tm_pirate_variantb	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_pirate_variantb_png.vtex_c
+5046	customplayer_tm_pirate_variantc	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_pirate_variantc_png.vtex_c
+5047	customplayer_tm_pirate_variantd	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_pirate_variantd_png.vtex_c
+5048	customplayer_tm_professional	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_professional_png.vtex_c
+5049	customplayer_tm_professional_var1	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_professional_var1_png.vtex_c
+5050	customplayer_tm_professional_var2	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_professional_var2_png.vtex_c
+5051	customplayer_tm_professional_var3	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_professional_var3_png.vtex_c
+5052	customplayer_tm_professional_var4	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_professional_var4_png.vtex_c
+5053	customplayer_tm_separatist	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_separatist_png.vtex_c
+5054	customplayer_tm_separatist_varianta	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_separatist_varianta_png.vtex_c
+5055	customplayer_tm_separatist_variantb	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_separatist_variantb_png.vtex_c
+5056	customplayer_tm_separatist_variantc	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_separatist_variantc_png.vtex_c
+5057	customplayer_tm_separatist_variantd	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_separatist_variantd_png.vtex_c
+5058	customplayer_ctm_gign	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gign_png.vtex_c
+5059	customplayer_ctm_gign_varianta	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gign_varianta_png.vtex_c
+5060	customplayer_ctm_gign_variantb	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gign_variantb_png.vtex_c
+5061	customplayer_ctm_gign_variantc	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gign_variantc_png.vtex_c
+5062	customplayer_ctm_gign_variantd	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gign_variantd_png.vtex_c
+5063	customplayer_ctm_gsg9	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gsg9_png.vtex_c
+5064	customplayer_ctm_gsg9_varianta	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gsg9_varianta_png.vtex_c
+5065	customplayer_ctm_gsg9_variantb	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gsg9_variantb_png.vtex_c
+5066	customplayer_ctm_gsg9_variantc	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gsg9_variantc_png.vtex_c
+5067	customplayer_ctm_gsg9_variantd	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_gsg9_variantd_png.vtex_c
+5068	customplayer_ctm_idf	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_idf_png.vtex_c
+5069	customplayer_ctm_idf_variantb	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_idf_variantb_png.vtex_c
+5070	customplayer_ctm_idf_variantc	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_idf_variantc_png.vtex_c
+5071	customplayer_ctm_idf_variantd	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_idf_variantd_png.vtex_c
+5072	customplayer_ctm_idf_variante	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_idf_variante_png.vtex_c
+5073	customplayer_ctm_idf_variantf	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_idf_variantf_png.vtex_c
+5074	customplayer_ctm_swat	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_png.vtex_c
+5075	customplayer_ctm_swat_varianta	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_varianta_png.vtex_c
+5076	customplayer_ctm_swat_variantb	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_variantb_png.vtex_c
+5077	customplayer_ctm_swat_variantc	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_variantc_png.vtex_c
+5078	customplayer_ctm_swat_variantd	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_swat_variantd_png.vtex_c
+5079	customplayer_ctm_sas_varianta	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_sas_varianta_png.vtex_c
+5080	customplayer_ctm_sas_variantb	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_sas_variantb_png.vtex_c
+5081	customplayer_ctm_sas_variantc	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_sas_variantc_png.vtex_c
+5082	customplayer_ctm_sas_variantd	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_sas_variantd_png.vtex_c
+5083	customplayer_ctm_st6	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_png.vtex_c
+5084	customplayer_ctm_st6_varianta	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_varianta_png.vtex_c
+5085	customplayer_ctm_st6_variantb	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variantb_png.vtex_c
+5086	customplayer_ctm_st6_variantc	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variantc_png.vtex_c
+5087	customplayer_ctm_st6_variantd	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variantd_png.vtex_c
+5088	customplayer_tm_balkan_variante	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_variante_png.vtex_c
+5089	customplayer_tm_balkan_varianta	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_varianta_png.vtex_c
+5090	customplayer_tm_balkan_variantb	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_variantb_png.vtex_c
+5091	customplayer_tm_balkan_variantc	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_variantc_png.vtex_c
+5092	customplayer_tm_balkan_variantd	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_variantd_png.vtex_c
+5093	customplayer_tm_jumpsuit_varianta	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_jumpsuit_varianta_png.vtex_c
+5094	customplayer_tm_jumpsuit_variantb	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_jumpsuit_variantb_png.vtex_c
+5095	customplayer_tm_jumpsuit_variantc	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_jumpsuit_variantc_png.vtex_c
+5096	customplayer_tm_phoenix_heavy	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_heavy_png.vtex_c
+5097	customplayer_ctm_heavy	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_heavy_png.vtex_c
+5100	customplayer_tm_leet_varianta	Default T Agent	T	common	default	agents/models/tm_leet/tm_leet_varianta.vmdl	panorama/images/econ/characters/customplayer_tm_leet_varianta_png.vtex_c
+5101	customplayer_tm_leet_variantb	Default T Agent	T	common	default	agents/models/tm_leet/tm_leet_variantb.vmdl	panorama/images/econ/characters/customplayer_tm_leet_variantb_png.vtex_c
+5102	customplayer_tm_leet_variantc	Default T Agent	T	common	default	agents/models/tm_leet/tm_leet_variantc.vmdl	panorama/images/econ/characters/customplayer_tm_leet_variantc_png.vtex_c
+5103	customplayer_tm_leet_variantd	Default T Agent	T	common	default	agents/models/tm_leet/tm_leet_variantd.vmdl	panorama/images/econ/characters/customplayer_tm_leet_variantd_png.vtex_c
+5104	customplayer_tm_leet_variante	Default T Agent	T	common	default	agents/models/tm_leet/tm_leet_variante.vmdl	panorama/images/econ/characters/customplayer_tm_leet_variante_png.vtex_c
+5105	customplayer_tm_leet_variantg	Ground Rebel  | Elite Crew	T	rare	agent	agents/models/tm_leet/tm_leet_variantg.vmdl	panorama/images/econ/characters/customplayer_tm_leet_variantg_png.vtex_c
+5106	customplayer_tm_leet_varianth	Osiris | Elite Crew	T	mythical	agent	agents/models/tm_leet/tm_leet_varianth.vmdl	panorama/images/econ/characters/customplayer_tm_leet_varianth_png.vtex_c
+5107	customplayer_tm_leet_varianti	Prof. Shahmat | Elite Crew	T	legendary	agent	agents/models/tm_leet/tm_leet_varianti.vmdl	panorama/images/econ/characters/customplayer_tm_leet_varianti_png.vtex_c
+5108	customplayer_tm_leet_variantf	The Elite Mr. Muhlik | Elite Crew	T	ancient	agent	agents/models/tm_leet/tm_leet_variantf.vmdl	panorama/images/econ/characters/customplayer_tm_leet_variantf_png.vtex_c
+5109	customplayer_tm_leet_variantj	Jungle Rebel | Elite Crew	T	rare	agent	agents/models/tm_leet/tm_leet_variantj.vmdl	panorama/images/econ/characters/customplayer_tm_leet_variantj_png.vtex_c
+5200	customplayer_tm_phoenix	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_png.vtex_c
+5201	customplayer_tm_phoenix_varianta	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix_varianta.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_varianta_png.vtex_c
+5202	customplayer_tm_phoenix_variantb	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix_variantb.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_variantb_png.vtex_c
+5203	customplayer_tm_phoenix_variantc	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix_variantc.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_variantc_png.vtex_c
+5204	customplayer_tm_phoenix_variantd	Default T Agent	T	common	default	agents/models/tm_phoenix/tm_phoenix_variantd.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_variantd_png.vtex_c
+5205	customplayer_tm_phoenix_varianth	Soldier | Phoenix	T	rare	agent	agents/models/tm_phoenix/tm_phoenix_varianth.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_varianth_png.vtex_c
+5206	customplayer_tm_phoenix_variantf	Enforcer | Phoenix	T	rare	agent	agents/models/tm_phoenix/tm_phoenix_variantf.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_variantf_png.vtex_c
+5207	customplayer_tm_phoenix_variantg	Slingshot | Phoenix	T	mythical	agent	agents/models/tm_phoenix/tm_phoenix_variantg.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_variantg_png.vtex_c
+5208	customplayer_tm_phoenix_varianti	Street Soldier | Phoenix	T	rare	agent	agents/models/tm_phoenix/tm_phoenix_varianti.vmdl	panorama/images/econ/characters/customplayer_tm_phoenix_varianti_png.vtex_c
+5300	customplayer_ctm_fbi	Default CT Agent	CT	common	default	agents/models/ctm_fbi/ctm_fbi.vmdl	panorama/images/econ/characters/customplayer_ctm_fbi_png.vtex_c
+5301	customplayer_ctm_fbi_varianta	Default CT Agent	CT	common	default	agents/models/ctm_fbi/ctm_fbi_varianta.vmdl	panorama/images/econ/characters/customplayer_ctm_fbi_varianta_png.vtex_c
+5302	customplayer_ctm_fbi_variantc	Default CT Agent	CT	common	default	agents/models/ctm_fbi/ctm_fbi_variantc.vmdl	panorama/images/econ/characters/customplayer_ctm_fbi_variantc_png.vtex_c
+5303	customplayer_ctm_fbi_variantd	Default CT Agent	CT	common	default	agents/models/ctm_fbi/ctm_fbi_variantd.vmdl	panorama/images/econ/characters/customplayer_ctm_fbi_variantd_png.vtex_c
+5304	customplayer_ctm_fbi_variante	Default CT Agent	CT	common	default	agents/models/ctm_fbi/ctm_fbi_variante.vmdl	panorama/images/econ/characters/customplayer_ctm_fbi_variante_png.vtex_c
+5305	customplayer_ctm_fbi_variantf	Operator | FBI SWAT	CT	rare	agent	agents/models/ctm_fbi/ctm_fbi_variantf.vmdl	panorama/images/econ/characters/customplayer_ctm_fbi_variantf_png.vtex_c
+5306	customplayer_ctm_fbi_variantg	Markus Delrow | FBI HRT	CT	mythical	agent	agents/models/ctm_fbi/ctm_fbi_variantg.vmdl	panorama/images/econ/characters/customplayer_ctm_fbi_variantg_png.vtex_c
+5307	customplayer_ctm_fbi_varianth	Michael Syfers  | FBI Sniper	CT	legendary	agent	agents/models/ctm_fbi/ctm_fbi_varianth.vmdl	panorama/images/econ/characters/customplayer_ctm_fbi_varianth_png.vtex_c
+5308	customplayer_ctm_fbi_variantb	Special Agent Ava | FBI	CT	ancient	agent	agents/models/ctm_fbi/ctm_fbi_variantb.vmdl	panorama/images/econ/characters/customplayer_ctm_fbi_variantb_png.vtex_c
+5400	customplayer_ctm_st6_variantk	3rd Commando Company | KSK	CT	rare	agent	agents/models/ctm_st6/ctm_st6_variantk.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variantk_png.vtex_c
+5401	customplayer_ctm_st6_variante	Seal Team 6 Soldier | NSWC SEAL	CT	rare	agent	agents/models/ctm_st6/ctm_st6_variante.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variante_png.vtex_c
+5402	customplayer_ctm_st6_variantg	Buckshot | NSWC SEAL	CT	mythical	agent	agents/models/ctm_st6/ctm_st6_variantg.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variantg_png.vtex_c
+5403	customplayer_ctm_st6_variantm	'Two Times' McCoy | USAF TACP	CT	legendary	agent	agents/models/ctm_st6/ctm_st6_variantm.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variantm_png.vtex_c
+5404	customplayer_ctm_st6_varianti	Lt. Commander Ricksaw | NSWC SEAL	CT	ancient	agent	agents/models/ctm_st6/ctm_st6_varianti.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_varianti_png.vtex_c
+5405	customplayer_ctm_st6_variantn	Primeiro Tenente | Brazilian 1st Battalion	CT	rare	agent	agents/models/ctm_st6/ctm_st6_variantn.vmdl	panorama/images/econ/characters/customplayer_ctm_st6_variantn_png.vtex_c
+5500	customplayer_tm_balkan_variantf	Dragomir | Sabre	T	mythical	agent	agents/models/tm_balkan/tm_balkan_variantf.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_variantf_png.vtex_c
+5501	customplayer_tm_balkan_varianti	Maximus | Sabre	T	mythical	agent	agents/models/tm_balkan/tm_balkan_varianti.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_varianti_png.vtex_c
+5502	customplayer_tm_balkan_variantg	Rezan The Ready | Sabre	T	legendary	agent	agents/models/tm_balkan/tm_balkan_variantg.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_variantg_png.vtex_c
+5503	customplayer_tm_balkan_variantj	Blackwolf | Sabre	T	legendary	agent	agents/models/tm_balkan/tm_balkan_variantj.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_variantj_png.vtex_c
+5504	customplayer_tm_balkan_varianth	'The Doctor' Romanov | Sabre	T	ancient	agent	agents/models/tm_balkan/tm_balkan_varianth.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_varianth_png.vtex_c
+5505	customplayer_tm_balkan_variantl	Dragomir | Sabre Footsoldier	T	rare	agent	agents/models/tm_balkan/tm_balkan_variantl.vmdl	panorama/images/econ/characters/customplayer_tm_balkan_variantl_png.vtex_c
+5600	customplayer_ctm_sas	Default CT Agent	CT	common	default	agents/models/ctm_sas/ctm_sas.vmdl	panorama/images/econ/characters/customplayer_ctm_sas_png.vtex_c
+5601	customplayer_ctm_sas_variantf	B Squadron Officer | SAS	CT	rare	agent	agents/models/ctm_sas/ctm_sas_variantf.vmdl	panorama/images/econ/characters/customplayer_ctm_sas_variantf_png.vtex_c
+5602	customplayer_ctm_sas_variantg	D Squadron Officer | NZSAS	CT	rare	agent	agents/models/ctm_sas/ctm_sas_variantg.vmdl	panorama/images/econ/characters/customplayer_ctm_sas_variantg_png.vtex_c

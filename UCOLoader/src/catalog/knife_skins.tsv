@@ -1,0 +1,677 @@
+defindex	class	paint_id	paint_name	english	rarity	wear_min	wear_max	in_lootlist	picture
+500	weapon_bayonet	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_aa_fade_light_png.vtex_c
+500	weapon_bayonet	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_blackpearl_marbleized_light_png.vtex_c
+500	weapon_bayonet	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_doppler_phase1_light_png.vtex_c
+500	weapon_bayonet	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_doppler_phase2_light_png.vtex_c
+500	weapon_bayonet	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_doppler_phase3_light_png.vtex_c
+500	weapon_bayonet	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_doppler_phase4_light_png.vtex_c
+500	weapon_bayonet	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_emerald_marbleized_light_png.vtex_c
+500	weapon_bayonet	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_gamma_doppler_phase1_light_png.vtex_c
+500	weapon_bayonet	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_gamma_doppler_phase2_light_png.vtex_c
+500	weapon_bayonet	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_gamma_doppler_phase3_light_png.vtex_c
+500	weapon_bayonet	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_gamma_doppler_phase4_light_png.vtex_c
+500	weapon_bayonet	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_marble_fade_light_png.vtex_c
+500	weapon_bayonet	580	am_marked_up	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_bayonet_am_marked_up_light_png.vtex_c
+500	weapon_bayonet	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_ruby_marbleized_light_png.vtex_c
+500	weapon_bayonet	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_am_sapphire_marbleized_light_png.vtex_c
+500	weapon_bayonet	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_bayonet_am_zebra_light_png.vtex_c
+500	weapon_bayonet	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_bayonet_an_tiger_orange_light_png.vtex_c
+500	weapon_bayonet	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_bayonet_aq_blued_light_png.vtex_c
+500	weapon_bayonet	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_bayonet_aq_blued_knife_light_png.vtex_c
+500	weapon_bayonet	410	aq_damascus	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_bayonet_aq_damascus_light_png.vtex_c
+500	weapon_bayonet	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_bayonet_aq_forced_light_png.vtex_c
+500	weapon_bayonet	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_bayonet_aq_forced_knife_light_png.vtex_c
+500	weapon_bayonet	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_bayonet_aq_oiled_light_png.vtex_c
+500	weapon_bayonet	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_bayonet_aq_oiled_knife_light_png.vtex_c
+500	weapon_bayonet	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_bayonet_aq_steel_knife_light_png.vtex_c
+500	weapon_bayonet	558	cu_bayonet_lore	Lore	ancient	0.000000	0.650000	0	panorama/images/econ/default_generated/weapon_bayonet_cu_bayonet_lore_light_png.vtex_c
+500	weapon_bayonet	563	cu_bayonet_stonewash	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_bayonet_cu_bayonet_stonewash_light_png.vtex_c
+500	weapon_bayonet	573	gs_bayonet_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_bayonet_gs_bayonet_autotronic_light_png.vtex_c
+500	weapon_bayonet	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_hy_ddpat_light_png.vtex_c
+500	weapon_bayonet	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_hy_ddpat_knife_light_png.vtex_c
+500	weapon_bayonet	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_hy_forest_boreal_light_png.vtex_c
+500	weapon_bayonet	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_hy_forest_boreal_knife_light_png.vtex_c
+500	weapon_bayonet	578	hy_ocean_knife	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_bayonet_hy_ocean_knife_light_png.vtex_c
+500	weapon_bayonet	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_hy_webs_light_png.vtex_c
+500	weapon_bayonet	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_hy_webs_knife_light_png.vtex_c
+500	weapon_bayonet	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_so_night_light_png.vtex_c
+500	weapon_bayonet	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_so_purple_light_png.vtex_c
+500	weapon_bayonet	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_sp_dapple_light_png.vtex_c
+500	weapon_bayonet	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_sp_mesh_tan_light_png.vtex_c
+500	weapon_bayonet	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_bayonet_sp_tape_urban_light_png.vtex_c
+515	weapon_knife_butterfly	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_aa_fade_light_png.vtex_c
+515	weapon_knife_butterfly	617	am_blackpearl_marbleized_b	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_blackpearl_marbleized_b_light_png.vtex_c
+515	weapon_knife_butterfly	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_doppler_phase1_light_png.vtex_c
+515	weapon_knife_butterfly	618	am_doppler_phase2_b	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_doppler_phase2_b_light_png.vtex_c
+515	weapon_knife_butterfly	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_doppler_phase3_light_png.vtex_c
+515	weapon_knife_butterfly	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_doppler_phase4_light_png.vtex_c
+515	weapon_knife_butterfly	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_emerald_marbleized_light_png.vtex_c
+515	weapon_knife_butterfly	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_gamma_doppler_phase1_light_png.vtex_c
+515	weapon_knife_butterfly	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_gamma_doppler_phase2_light_png.vtex_c
+515	weapon_knife_butterfly	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_gamma_doppler_phase3_light_png.vtex_c
+515	weapon_knife_butterfly	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_gamma_doppler_phase4_light_png.vtex_c
+515	weapon_knife_butterfly	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_marble_fade_light_png.vtex_c
+515	weapon_knife_butterfly	581	am_marked_up_90	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_marked_up_90_light_png.vtex_c
+515	weapon_knife_butterfly	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_ruby_marbleized_light_png.vtex_c
+515	weapon_knife_butterfly	619	am_sapphire_marbleized_b	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_sapphire_marbleized_b_light_png.vtex_c
+515	weapon_knife_butterfly	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_am_zebra_light_png.vtex_c
+515	weapon_knife_butterfly	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_an_tiger_orange_light_png.vtex_c
+515	weapon_knife_butterfly	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_aq_blued_light_png.vtex_c
+515	weapon_knife_butterfly	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_aq_blued_knife_light_png.vtex_c
+515	weapon_knife_butterfly	411	aq_damascus_90	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_aq_damascus_90_light_png.vtex_c
+515	weapon_knife_butterfly	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_aq_forced_light_png.vtex_c
+515	weapon_knife_butterfly	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_aq_forced_knife_light_png.vtex_c
+515	weapon_knife_butterfly	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_aq_oiled_light_png.vtex_c
+515	weapon_knife_butterfly	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_aq_oiled_knife_light_png.vtex_c
+515	weapon_knife_butterfly	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_aq_steel_knife_light_png.vtex_c
+515	weapon_knife_butterfly	1105	cu_butterfly_lore	Lore	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_cu_butterfly_lore_light_png.vtex_c
+515	weapon_knife_butterfly	1115	gs_butterfly_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_gs_butterfly_autotronic_light_png.vtex_c
+515	weapon_knife_butterfly	1110	gs_butterfly_black_laminate	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_gs_butterfly_black_laminate_light_png.vtex_c
+515	weapon_knife_butterfly	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_hy_ddpat_light_png.vtex_c
+515	weapon_knife_butterfly	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_hy_ddpat_knife_light_png.vtex_c
+515	weapon_knife_butterfly	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_hy_forest_boreal_light_png.vtex_c
+515	weapon_knife_butterfly	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_hy_forest_boreal_knife_light_png.vtex_c
+515	weapon_knife_butterfly	579	hy_ocean_knife_90	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_butterfly_hy_ocean_knife_90_light_png.vtex_c
+515	weapon_knife_butterfly	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_hy_webs_light_png.vtex_c
+515	weapon_knife_butterfly	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_hy_webs_knife_light_png.vtex_c
+515	weapon_knife_butterfly	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_so_night_light_png.vtex_c
+515	weapon_knife_butterfly	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_so_purple_light_png.vtex_c
+515	weapon_knife_butterfly	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_sp_dapple_light_png.vtex_c
+515	weapon_knife_butterfly	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_sp_mesh_tan_light_png.vtex_c
+515	weapon_knife_butterfly	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_butterfly_sp_tape_urban_light_png.vtex_c
+518	weapon_knife_canis	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_aa_fade_light_png.vtex_c
+518	weapon_knife_canis	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_am_blackpearl_marbleized_light_png.vtex_c
+518	weapon_knife_canis	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_am_doppler_phase1_light_png.vtex_c
+518	weapon_knife_canis	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_am_doppler_phase2_light_png.vtex_c
+518	weapon_knife_canis	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_am_doppler_phase3_light_png.vtex_c
+518	weapon_knife_canis	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_am_doppler_phase4_light_png.vtex_c
+518	weapon_knife_canis	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_am_marble_fade_light_png.vtex_c
+518	weapon_knife_canis	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_am_ruby_marbleized_light_png.vtex_c
+518	weapon_knife_canis	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_am_sapphire_marbleized_light_png.vtex_c
+518	weapon_knife_canis	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_canis_am_zebra_light_png.vtex_c
+518	weapon_knife_canis	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_canis_an_tiger_orange_light_png.vtex_c
+518	weapon_knife_canis	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_canis_aq_blued_light_png.vtex_c
+518	weapon_knife_canis	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_canis_aq_blued_knife_light_png.vtex_c
+518	weapon_knife_canis	410	aq_damascus	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_canis_aq_damascus_light_png.vtex_c
+518	weapon_knife_canis	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_canis_aq_forced_light_png.vtex_c
+518	weapon_knife_canis	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_canis_aq_forced_knife_light_png.vtex_c
+518	weapon_knife_canis	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_canis_aq_oiled_light_png.vtex_c
+518	weapon_knife_canis	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_canis_aq_oiled_knife_light_png.vtex_c
+518	weapon_knife_canis	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_canis_aq_steel_knife_light_png.vtex_c
+518	weapon_knife_canis	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_hy_ddpat_light_png.vtex_c
+518	weapon_knife_canis	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_hy_ddpat_knife_light_png.vtex_c
+518	weapon_knife_canis	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_hy_forest_boreal_light_png.vtex_c
+518	weapon_knife_canis	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_hy_forest_boreal_knife_light_png.vtex_c
+518	weapon_knife_canis	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_hy_webs_light_png.vtex_c
+518	weapon_knife_canis	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_hy_webs_knife_light_png.vtex_c
+518	weapon_knife_canis	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_so_purple_light_png.vtex_c
+518	weapon_knife_canis	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_sp_dapple_light_png.vtex_c
+518	weapon_knife_canis	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_sp_mesh_tan_light_png.vtex_c
+518	weapon_knife_canis	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_sp_nightstripe_light_png.vtex_c
+518	weapon_knife_canis	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_canis_sp_tape_urban_light_png.vtex_c
+517	weapon_knife_cord	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_aa_fade_light_png.vtex_c
+517	weapon_knife_cord	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_am_blackpearl_marbleized_light_png.vtex_c
+517	weapon_knife_cord	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_am_doppler_phase1_light_png.vtex_c
+517	weapon_knife_cord	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_am_doppler_phase2_light_png.vtex_c
+517	weapon_knife_cord	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_am_doppler_phase3_light_png.vtex_c
+517	weapon_knife_cord	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_am_doppler_phase4_light_png.vtex_c
+517	weapon_knife_cord	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_am_marble_fade_light_png.vtex_c
+517	weapon_knife_cord	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_am_ruby_marbleized_light_png.vtex_c
+517	weapon_knife_cord	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_am_sapphire_marbleized_light_png.vtex_c
+517	weapon_knife_cord	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_cord_am_zebra_light_png.vtex_c
+517	weapon_knife_cord	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_cord_an_tiger_orange_light_png.vtex_c
+517	weapon_knife_cord	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_cord_aq_blued_light_png.vtex_c
+517	weapon_knife_cord	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_cord_aq_blued_knife_light_png.vtex_c
+517	weapon_knife_cord	410	aq_damascus	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_cord_aq_damascus_light_png.vtex_c
+517	weapon_knife_cord	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_cord_aq_forced_light_png.vtex_c
+517	weapon_knife_cord	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_cord_aq_forced_knife_light_png.vtex_c
+517	weapon_knife_cord	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_cord_aq_oiled_light_png.vtex_c
+517	weapon_knife_cord	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_cord_aq_oiled_knife_light_png.vtex_c
+517	weapon_knife_cord	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_cord_aq_steel_knife_light_png.vtex_c
+517	weapon_knife_cord	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_hy_ddpat_light_png.vtex_c
+517	weapon_knife_cord	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_hy_ddpat_knife_light_png.vtex_c
+517	weapon_knife_cord	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_hy_forest_boreal_light_png.vtex_c
+517	weapon_knife_cord	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_hy_forest_boreal_knife_light_png.vtex_c
+517	weapon_knife_cord	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_hy_webs_light_png.vtex_c
+517	weapon_knife_cord	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_hy_webs_knife_light_png.vtex_c
+517	weapon_knife_cord	621	so_purple_falchion	Ultraviolet	ancient	0.060000	0.800000	0	panorama/images/econ/default_generated/weapon_knife_cord_so_purple_falchion_light_png.vtex_c
+517	weapon_knife_cord	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_sp_dapple_light_png.vtex_c
+517	weapon_knife_cord	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_sp_mesh_tan_light_png.vtex_c
+517	weapon_knife_cord	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_sp_nightstripe_light_png.vtex_c
+517	weapon_knife_cord	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_cord_sp_tape_urban_light_png.vtex_c
+503	weapon_knife_css	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_css_aa_fade_light_png.vtex_c
+503	weapon_knife_css	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_css_am_zebra_light_png.vtex_c
+503	weapon_knife_css	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_css_aq_blued_light_png.vtex_c
+503	weapon_knife_css	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_css_aq_blued_knife_light_png.vtex_c
+503	weapon_knife_css	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_css_aq_forced_light_png.vtex_c
+503	weapon_knife_css	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_css_aq_forced_knife_light_png.vtex_c
+503	weapon_knife_css	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_css_aq_oiled_light_png.vtex_c
+503	weapon_knife_css	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_css_aq_oiled_knife_light_png.vtex_c
+503	weapon_knife_css	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_hy_ddpat_light_png.vtex_c
+503	weapon_knife_css	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_hy_ddpat_knife_light_png.vtex_c
+503	weapon_knife_css	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_hy_forest_boreal_light_png.vtex_c
+503	weapon_knife_css	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_hy_forest_boreal_knife_light_png.vtex_c
+503	weapon_knife_css	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_hy_webs_light_png.vtex_c
+503	weapon_knife_css	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_hy_webs_knife_light_png.vtex_c
+503	weapon_knife_css	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_sp_dapple_light_png.vtex_c
+503	weapon_knife_css	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_sp_mesh_tan_light_png.vtex_c
+503	weapon_knife_css	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_sp_nightstripe_light_png.vtex_c
+503	weapon_knife_css	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_css_sp_tape_urban_light_png.vtex_c
+512	weapon_knife_falchion	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_aa_fade_light_png.vtex_c
+512	weapon_knife_falchion	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_blackpearl_marbleized_light_png.vtex_c
+512	weapon_knife_falchion	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_doppler_phase1_light_png.vtex_c
+512	weapon_knife_falchion	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_doppler_phase2_light_png.vtex_c
+512	weapon_knife_falchion	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_doppler_phase3_light_png.vtex_c
+512	weapon_knife_falchion	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_doppler_phase4_light_png.vtex_c
+512	weapon_knife_falchion	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_emerald_marbleized_light_png.vtex_c
+512	weapon_knife_falchion	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_gamma_doppler_phase1_light_png.vtex_c
+512	weapon_knife_falchion	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_gamma_doppler_phase2_light_png.vtex_c
+512	weapon_knife_falchion	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_gamma_doppler_phase3_light_png.vtex_c
+512	weapon_knife_falchion	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_gamma_doppler_phase4_light_png.vtex_c
+512	weapon_knife_falchion	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_marble_fade_light_png.vtex_c
+512	weapon_knife_falchion	581	am_marked_up_90	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_marked_up_90_light_png.vtex_c
+512	weapon_knife_falchion	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_ruby_marbleized_light_png.vtex_c
+512	weapon_knife_falchion	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_sapphire_marbleized_light_png.vtex_c
+512	weapon_knife_falchion	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_falchion_am_zebra_light_png.vtex_c
+512	weapon_knife_falchion	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_falchion_an_tiger_orange_light_png.vtex_c
+512	weapon_knife_falchion	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_falchion_aq_blued_light_png.vtex_c
+512	weapon_knife_falchion	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_falchion_aq_blued_knife_light_png.vtex_c
+512	weapon_knife_falchion	411	aq_damascus_90	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_falchion_aq_damascus_90_light_png.vtex_c
+512	weapon_knife_falchion	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_falchion_aq_forced_light_png.vtex_c
+512	weapon_knife_falchion	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_falchion_aq_forced_knife_light_png.vtex_c
+512	weapon_knife_falchion	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_falchion_aq_oiled_light_png.vtex_c
+512	weapon_knife_falchion	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_falchion_aq_oiled_knife_light_png.vtex_c
+512	weapon_knife_falchion	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_falchion_aq_steel_knife_light_png.vtex_c
+512	weapon_knife_falchion	1106	cu_falchion_lore	Lore	ancient	0.000000	0.650000	0	panorama/images/econ/default_generated/weapon_knife_falchion_cu_falchion_lore_light_png.vtex_c
+512	weapon_knife_falchion	1116	gs_falchion_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_knife_falchion_gs_falchion_autotronic_light_png.vtex_c
+512	weapon_knife_falchion	1111	gs_falchion_black_laminate	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_falchion_gs_falchion_black_laminate_light_png.vtex_c
+512	weapon_knife_falchion	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_hy_ddpat_light_png.vtex_c
+512	weapon_knife_falchion	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_hy_ddpat_knife_light_png.vtex_c
+512	weapon_knife_falchion	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_hy_forest_boreal_light_png.vtex_c
+512	weapon_knife_falchion	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_hy_forest_boreal_knife_light_png.vtex_c
+512	weapon_knife_falchion	579	hy_ocean_knife_90	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_falchion_hy_ocean_knife_90_light_png.vtex_c
+512	weapon_knife_falchion	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_hy_webs_light_png.vtex_c
+512	weapon_knife_falchion	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_hy_webs_knife_light_png.vtex_c
+512	weapon_knife_falchion	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_so_night_light_png.vtex_c
+512	weapon_knife_falchion	621	so_purple_falchion	Ultraviolet	ancient	0.060000	0.800000	0	panorama/images/econ/default_generated/weapon_knife_falchion_so_purple_falchion_light_png.vtex_c
+512	weapon_knife_falchion	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_sp_dapple_light_png.vtex_c
+512	weapon_knife_falchion	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_sp_mesh_tan_light_png.vtex_c
+512	weapon_knife_falchion	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_falchion_sp_tape_urban_light_png.vtex_c
+505	weapon_knife_flip	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_aa_fade_light_png.vtex_c
+505	weapon_knife_flip	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_blackpearl_marbleized_light_png.vtex_c
+505	weapon_knife_flip	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_doppler_phase1_light_png.vtex_c
+505	weapon_knife_flip	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_doppler_phase2_light_png.vtex_c
+505	weapon_knife_flip	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_doppler_phase3_light_png.vtex_c
+505	weapon_knife_flip	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_doppler_phase4_light_png.vtex_c
+505	weapon_knife_flip	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_emerald_marbleized_light_png.vtex_c
+505	weapon_knife_flip	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_gamma_doppler_phase1_light_png.vtex_c
+505	weapon_knife_flip	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_gamma_doppler_phase2_light_png.vtex_c
+505	weapon_knife_flip	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_gamma_doppler_phase3_light_png.vtex_c
+505	weapon_knife_flip	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_gamma_doppler_phase4_light_png.vtex_c
+505	weapon_knife_flip	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_marble_fade_light_png.vtex_c
+505	weapon_knife_flip	580	am_marked_up	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_marked_up_light_png.vtex_c
+505	weapon_knife_flip	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_ruby_marbleized_light_png.vtex_c
+505	weapon_knife_flip	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_sapphire_marbleized_light_png.vtex_c
+505	weapon_knife_flip	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_flip_am_zebra_light_png.vtex_c
+505	weapon_knife_flip	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_flip_an_tiger_orange_light_png.vtex_c
+505	weapon_knife_flip	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_flip_aq_blued_light_png.vtex_c
+505	weapon_knife_flip	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_flip_aq_blued_knife_light_png.vtex_c
+505	weapon_knife_flip	410	aq_damascus	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_flip_aq_damascus_light_png.vtex_c
+505	weapon_knife_flip	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_flip_aq_forced_light_png.vtex_c
+505	weapon_knife_flip	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_flip_aq_forced_knife_light_png.vtex_c
+505	weapon_knife_flip	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_flip_aq_oiled_light_png.vtex_c
+505	weapon_knife_flip	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_flip_aq_oiled_knife_light_png.vtex_c
+505	weapon_knife_flip	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_flip_aq_steel_knife_light_png.vtex_c
+505	weapon_knife_flip	559	cu_flip_lore	Lore	ancient	0.000000	0.650000	0	panorama/images/econ/default_generated/weapon_knife_flip_cu_flip_lore_light_png.vtex_c
+505	weapon_knife_flip	564	cu_flip_stonewash	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_flip_cu_flip_stonewash_light_png.vtex_c
+505	weapon_knife_flip	574	gs_flip_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_knife_flip_gs_flip_autotronic_light_png.vtex_c
+505	weapon_knife_flip	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_hy_ddpat_light_png.vtex_c
+505	weapon_knife_flip	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_hy_ddpat_knife_light_png.vtex_c
+505	weapon_knife_flip	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_hy_forest_boreal_light_png.vtex_c
+505	weapon_knife_flip	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_hy_forest_boreal_knife_light_png.vtex_c
+505	weapon_knife_flip	578	hy_ocean_knife	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_flip_hy_ocean_knife_light_png.vtex_c
+505	weapon_knife_flip	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_hy_webs_light_png.vtex_c
+505	weapon_knife_flip	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_hy_webs_knife_light_png.vtex_c
+505	weapon_knife_flip	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_so_night_light_png.vtex_c
+505	weapon_knife_flip	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_so_purple_light_png.vtex_c
+505	weapon_knife_flip	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_sp_dapple_light_png.vtex_c
+505	weapon_knife_flip	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_sp_mesh_tan_light_png.vtex_c
+505	weapon_knife_flip	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_flip_sp_tape_urban_light_png.vtex_c
+506	weapon_knife_gut	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_aa_fade_light_png.vtex_c
+506	weapon_knife_gut	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_blackpearl_marbleized_light_png.vtex_c
+506	weapon_knife_gut	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_doppler_phase1_light_png.vtex_c
+506	weapon_knife_gut	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_doppler_phase2_light_png.vtex_c
+506	weapon_knife_gut	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_doppler_phase3_light_png.vtex_c
+506	weapon_knife_gut	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_doppler_phase4_light_png.vtex_c
+506	weapon_knife_gut	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_emerald_marbleized_light_png.vtex_c
+506	weapon_knife_gut	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_gamma_doppler_phase1_light_png.vtex_c
+506	weapon_knife_gut	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_gamma_doppler_phase2_light_png.vtex_c
+506	weapon_knife_gut	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_gamma_doppler_phase3_light_png.vtex_c
+506	weapon_knife_gut	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_gamma_doppler_phase4_light_png.vtex_c
+506	weapon_knife_gut	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_marble_fade_light_png.vtex_c
+506	weapon_knife_gut	580	am_marked_up	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_marked_up_light_png.vtex_c
+506	weapon_knife_gut	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_ruby_marbleized_light_png.vtex_c
+506	weapon_knife_gut	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_sapphire_marbleized_light_png.vtex_c
+506	weapon_knife_gut	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_gut_am_zebra_light_png.vtex_c
+506	weapon_knife_gut	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gut_an_tiger_orange_light_png.vtex_c
+506	weapon_knife_gut	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gut_aq_blued_light_png.vtex_c
+506	weapon_knife_gut	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gut_aq_blued_knife_light_png.vtex_c
+506	weapon_knife_gut	410	aq_damascus	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_gut_aq_damascus_light_png.vtex_c
+506	weapon_knife_gut	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gut_aq_forced_light_png.vtex_c
+506	weapon_knife_gut	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gut_aq_forced_knife_light_png.vtex_c
+506	weapon_knife_gut	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gut_aq_oiled_light_png.vtex_c
+506	weapon_knife_gut	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gut_aq_oiled_knife_light_png.vtex_c
+506	weapon_knife_gut	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gut_aq_steel_knife_light_png.vtex_c
+506	weapon_knife_gut	560	cu_gut_lore	Lore	ancient	0.000000	0.650000	0	panorama/images/econ/default_generated/weapon_knife_gut_cu_gut_lore_light_png.vtex_c
+506	weapon_knife_gut	565	cu_gut_stonewash	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gut_cu_gut_stonewash_light_png.vtex_c
+506	weapon_knife_gut	575	gs_gut_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_knife_gut_gs_gut_autotronic_light_png.vtex_c
+506	weapon_knife_gut	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_hy_ddpat_light_png.vtex_c
+506	weapon_knife_gut	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_hy_ddpat_knife_light_png.vtex_c
+506	weapon_knife_gut	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_hy_forest_boreal_light_png.vtex_c
+506	weapon_knife_gut	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_hy_forest_boreal_knife_light_png.vtex_c
+506	weapon_knife_gut	578	hy_ocean_knife	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_gut_hy_ocean_knife_light_png.vtex_c
+506	weapon_knife_gut	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_hy_webs_light_png.vtex_c
+506	weapon_knife_gut	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_hy_webs_knife_light_png.vtex_c
+506	weapon_knife_gut	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_so_night_light_png.vtex_c
+506	weapon_knife_gut	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_so_purple_light_png.vtex_c
+506	weapon_knife_gut	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_sp_dapple_light_png.vtex_c
+506	weapon_knife_gut	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_sp_mesh_tan_light_png.vtex_c
+506	weapon_knife_gut	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gut_sp_tape_urban_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_aa_fade_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_am_blackpearl_marbleized_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_am_doppler_phase1_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_am_doppler_phase2_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_am_doppler_phase3_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_am_doppler_phase4_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_am_marble_fade_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_am_ruby_marbleized_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_am_sapphire_marbleized_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_am_zebra_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_an_tiger_orange_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_aq_blued_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_aq_blued_knife_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	857	aq_damascus_prisma	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_aq_damascus_prisma_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_aq_forced_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_aq_forced_knife_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_aq_oiled_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_aq_oiled_knife_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_aq_steel_knife_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_hy_ddpat_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_hy_ddpat_knife_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_hy_forest_boreal_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_hy_forest_boreal_knife_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_hy_webs_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_hy_webs_knife_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_so_purple_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_sp_dapple_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_sp_mesh_tan_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_sp_nightstripe_light_png.vtex_c
+520	weapon_knife_gypsy_jackknife	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_gypsy_jackknife_sp_tape_urban_light_png.vtex_c
+507	weapon_knife_karambit	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_aa_fade_light_png.vtex_c
+507	weapon_knife_karambit	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_blackpearl_marbleized_light_png.vtex_c
+507	weapon_knife_karambit	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_doppler_phase1_light_png.vtex_c
+507	weapon_knife_karambit	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_doppler_phase2_light_png.vtex_c
+507	weapon_knife_karambit	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_doppler_phase3_light_png.vtex_c
+507	weapon_knife_karambit	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_doppler_phase4_light_png.vtex_c
+507	weapon_knife_karambit	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_emerald_marbleized_light_png.vtex_c
+507	weapon_knife_karambit	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_gamma_doppler_phase1_light_png.vtex_c
+507	weapon_knife_karambit	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_gamma_doppler_phase2_light_png.vtex_c
+507	weapon_knife_karambit	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_gamma_doppler_phase3_light_png.vtex_c
+507	weapon_knife_karambit	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_gamma_doppler_phase4_light_png.vtex_c
+507	weapon_knife_karambit	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_marble_fade_light_png.vtex_c
+507	weapon_knife_karambit	582	am_marked_up_fine	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_marked_up_fine_light_png.vtex_c
+507	weapon_knife_karambit	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_ruby_marbleized_light_png.vtex_c
+507	weapon_knife_karambit	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_sapphire_marbleized_light_png.vtex_c
+507	weapon_knife_karambit	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_karambit_am_zebra_light_png.vtex_c
+507	weapon_knife_karambit	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_karambit_an_tiger_orange_light_png.vtex_c
+507	weapon_knife_karambit	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_karambit_aq_blued_light_png.vtex_c
+507	weapon_knife_karambit	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_karambit_aq_blued_knife_light_png.vtex_c
+507	weapon_knife_karambit	410	aq_damascus	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_karambit_aq_damascus_light_png.vtex_c
+507	weapon_knife_karambit	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_karambit_aq_forced_light_png.vtex_c
+507	weapon_knife_karambit	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_karambit_aq_forced_knife_light_png.vtex_c
+507	weapon_knife_karambit	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_karambit_aq_oiled_light_png.vtex_c
+507	weapon_knife_karambit	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_karambit_aq_oiled_knife_light_png.vtex_c
+507	weapon_knife_karambit	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_karambit_aq_steel_knife_light_png.vtex_c
+507	weapon_knife_karambit	561	cu_karam_lore	Lore	ancient	0.000000	0.650000	0	panorama/images/econ/default_generated/weapon_knife_karambit_cu_karam_lore_light_png.vtex_c
+507	weapon_knife_karambit	566	cu_karam_stonewash	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_karambit_cu_karam_stonewash_light_png.vtex_c
+507	weapon_knife_karambit	576	gs_karam_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_knife_karambit_gs_karam_autotronic_light_png.vtex_c
+507	weapon_knife_karambit	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_hy_ddpat_light_png.vtex_c
+507	weapon_knife_karambit	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_hy_ddpat_knife_light_png.vtex_c
+507	weapon_knife_karambit	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_hy_forest_boreal_light_png.vtex_c
+507	weapon_knife_karambit	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_hy_forest_boreal_knife_light_png.vtex_c
+507	weapon_knife_karambit	578	hy_ocean_knife	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_karambit_hy_ocean_knife_light_png.vtex_c
+507	weapon_knife_karambit	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_hy_webs_light_png.vtex_c
+507	weapon_knife_karambit	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_hy_webs_knife_light_png.vtex_c
+507	weapon_knife_karambit	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_so_night_light_png.vtex_c
+507	weapon_knife_karambit	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_so_purple_light_png.vtex_c
+507	weapon_knife_karambit	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_sp_dapple_light_png.vtex_c
+507	weapon_knife_karambit	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_sp_mesh_tan_light_png.vtex_c
+507	weapon_knife_karambit	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_karambit_sp_tape_urban_light_png.vtex_c
+526	weapon_knife_kukri	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_kukri_aa_fade_light_png.vtex_c
+526	weapon_knife_kukri	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_kukri_am_zebra_light_png.vtex_c
+526	weapon_knife_kukri	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_kukri_aq_blued_light_png.vtex_c
+526	weapon_knife_kukri	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_kukri_aq_blued_knife_light_png.vtex_c
+526	weapon_knife_kukri	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_kukri_aq_forced_light_png.vtex_c
+526	weapon_knife_kukri	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_kukri_aq_forced_knife_light_png.vtex_c
+526	weapon_knife_kukri	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_kukri_aq_oiled_light_png.vtex_c
+526	weapon_knife_kukri	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_kukri_aq_oiled_knife_light_png.vtex_c
+526	weapon_knife_kukri	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_hy_ddpat_light_png.vtex_c
+526	weapon_knife_kukri	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_hy_ddpat_knife_light_png.vtex_c
+526	weapon_knife_kukri	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_hy_forest_boreal_light_png.vtex_c
+526	weapon_knife_kukri	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_hy_forest_boreal_knife_light_png.vtex_c
+526	weapon_knife_kukri	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_hy_webs_light_png.vtex_c
+526	weapon_knife_kukri	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_hy_webs_knife_light_png.vtex_c
+526	weapon_knife_kukri	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_sp_dapple_light_png.vtex_c
+526	weapon_knife_kukri	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_sp_mesh_tan_light_png.vtex_c
+526	weapon_knife_kukri	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_sp_nightstripe_light_png.vtex_c
+526	weapon_knife_kukri	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_kukri_sp_tape_urban_light_png.vtex_c
+508	weapon_knife_m9_bayonet	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_aa_fade_light_png.vtex_c
+508	weapon_knife_m9_bayonet	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_blackpearl_marbleized_light_png.vtex_c
+508	weapon_knife_m9_bayonet	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_doppler_phase1_light_png.vtex_c
+508	weapon_knife_m9_bayonet	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_doppler_phase2_light_png.vtex_c
+508	weapon_knife_m9_bayonet	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_doppler_phase3_light_png.vtex_c
+508	weapon_knife_m9_bayonet	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_doppler_phase4_light_png.vtex_c
+508	weapon_knife_m9_bayonet	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_emerald_marbleized_light_png.vtex_c
+508	weapon_knife_m9_bayonet	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_gamma_doppler_phase1_light_png.vtex_c
+508	weapon_knife_m9_bayonet	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_gamma_doppler_phase2_light_png.vtex_c
+508	weapon_knife_m9_bayonet	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_gamma_doppler_phase3_light_png.vtex_c
+508	weapon_knife_m9_bayonet	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_gamma_doppler_phase4_light_png.vtex_c
+508	weapon_knife_m9_bayonet	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_marble_fade_light_png.vtex_c
+508	weapon_knife_m9_bayonet	581	am_marked_up_90	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_marked_up_90_light_png.vtex_c
+508	weapon_knife_m9_bayonet	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_ruby_marbleized_light_png.vtex_c
+508	weapon_knife_m9_bayonet	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_sapphire_marbleized_light_png.vtex_c
+508	weapon_knife_m9_bayonet	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_am_zebra_light_png.vtex_c
+508	weapon_knife_m9_bayonet	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_an_tiger_orange_light_png.vtex_c
+508	weapon_knife_m9_bayonet	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_aq_blued_light_png.vtex_c
+508	weapon_knife_m9_bayonet	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_aq_blued_knife_light_png.vtex_c
+508	weapon_knife_m9_bayonet	411	aq_damascus_90	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_aq_damascus_90_light_png.vtex_c
+508	weapon_knife_m9_bayonet	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_aq_forced_light_png.vtex_c
+508	weapon_knife_m9_bayonet	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_aq_forced_knife_light_png.vtex_c
+508	weapon_knife_m9_bayonet	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_aq_oiled_light_png.vtex_c
+508	weapon_knife_m9_bayonet	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_aq_oiled_knife_light_png.vtex_c
+508	weapon_knife_m9_bayonet	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_aq_steel_knife_light_png.vtex_c
+508	weapon_knife_m9_bayonet	562	cu_m9_bay_lore	Lore	ancient	0.000000	0.650000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_cu_m9_bay_lore_light_png.vtex_c
+508	weapon_knife_m9_bayonet	567	cu_m9_bay_stonewash	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_cu_m9_bay_stonewash_light_png.vtex_c
+508	weapon_knife_m9_bayonet	577	gs_m9_bay_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_gs_m9_bay_autotronic_light_png.vtex_c
+508	weapon_knife_m9_bayonet	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_hy_ddpat_light_png.vtex_c
+508	weapon_knife_m9_bayonet	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_hy_ddpat_knife_light_png.vtex_c
+508	weapon_knife_m9_bayonet	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_hy_forest_boreal_light_png.vtex_c
+508	weapon_knife_m9_bayonet	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_hy_forest_boreal_knife_light_png.vtex_c
+508	weapon_knife_m9_bayonet	579	hy_ocean_knife_90	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_hy_ocean_knife_90_light_png.vtex_c
+508	weapon_knife_m9_bayonet	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_hy_webs_light_png.vtex_c
+508	weapon_knife_m9_bayonet	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_hy_webs_knife_light_png.vtex_c
+508	weapon_knife_m9_bayonet	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_so_night_light_png.vtex_c
+508	weapon_knife_m9_bayonet	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_so_purple_light_png.vtex_c
+508	weapon_knife_m9_bayonet	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_sp_dapple_light_png.vtex_c
+508	weapon_knife_m9_bayonet	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_sp_mesh_tan_light_png.vtex_c
+508	weapon_knife_m9_bayonet	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_m9_bayonet_sp_tape_urban_light_png.vtex_c
+521	weapon_knife_outdoor	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_aa_fade_light_png.vtex_c
+521	weapon_knife_outdoor	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_am_blackpearl_marbleized_light_png.vtex_c
+521	weapon_knife_outdoor	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_am_doppler_phase1_light_png.vtex_c
+521	weapon_knife_outdoor	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_am_doppler_phase2_light_png.vtex_c
+521	weapon_knife_outdoor	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_am_doppler_phase3_light_png.vtex_c
+521	weapon_knife_outdoor	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_am_doppler_phase4_light_png.vtex_c
+521	weapon_knife_outdoor	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_am_marble_fade_light_png.vtex_c
+521	weapon_knife_outdoor	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_am_ruby_marbleized_light_png.vtex_c
+521	weapon_knife_outdoor	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_am_sapphire_marbleized_light_png.vtex_c
+521	weapon_knife_outdoor	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_am_zebra_light_png.vtex_c
+521	weapon_knife_outdoor	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_an_tiger_orange_light_png.vtex_c
+521	weapon_knife_outdoor	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_aq_blued_light_png.vtex_c
+521	weapon_knife_outdoor	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_aq_blued_knife_light_png.vtex_c
+521	weapon_knife_outdoor	410	aq_damascus	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_aq_damascus_light_png.vtex_c
+521	weapon_knife_outdoor	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_aq_forced_light_png.vtex_c
+521	weapon_knife_outdoor	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_aq_forced_knife_light_png.vtex_c
+521	weapon_knife_outdoor	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_aq_oiled_light_png.vtex_c
+521	weapon_knife_outdoor	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_aq_oiled_knife_light_png.vtex_c
+521	weapon_knife_outdoor	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_outdoor_aq_steel_knife_light_png.vtex_c
+521	weapon_knife_outdoor	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_hy_ddpat_light_png.vtex_c
+521	weapon_knife_outdoor	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_hy_ddpat_knife_light_png.vtex_c
+521	weapon_knife_outdoor	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_hy_forest_boreal_light_png.vtex_c
+521	weapon_knife_outdoor	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_hy_forest_boreal_knife_light_png.vtex_c
+521	weapon_knife_outdoor	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_hy_webs_light_png.vtex_c
+521	weapon_knife_outdoor	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_hy_webs_knife_light_png.vtex_c
+521	weapon_knife_outdoor	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_so_purple_light_png.vtex_c
+521	weapon_knife_outdoor	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_sp_dapple_light_png.vtex_c
+521	weapon_knife_outdoor	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_sp_mesh_tan_light_png.vtex_c
+521	weapon_knife_outdoor	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_sp_nightstripe_light_png.vtex_c
+521	weapon_knife_outdoor	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_outdoor_sp_tape_urban_light_png.vtex_c
+516	weapon_knife_push	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_aa_fade_light_png.vtex_c
+516	weapon_knife_push	617	am_blackpearl_marbleized_b	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_blackpearl_marbleized_b_light_png.vtex_c
+516	weapon_knife_push	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_doppler_phase1_light_png.vtex_c
+516	weapon_knife_push	618	am_doppler_phase2_b	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_doppler_phase2_b_light_png.vtex_c
+516	weapon_knife_push	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_doppler_phase3_light_png.vtex_c
+516	weapon_knife_push	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_doppler_phase4_light_png.vtex_c
+516	weapon_knife_push	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_emerald_marbleized_light_png.vtex_c
+516	weapon_knife_push	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_gamma_doppler_phase1_light_png.vtex_c
+516	weapon_knife_push	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_gamma_doppler_phase2_light_png.vtex_c
+516	weapon_knife_push	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_gamma_doppler_phase3_light_png.vtex_c
+516	weapon_knife_push	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_gamma_doppler_phase4_light_png.vtex_c
+516	weapon_knife_push	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_marble_fade_light_png.vtex_c
+516	weapon_knife_push	581	am_marked_up_90	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_knife_push_am_marked_up_90_light_png.vtex_c
+516	weapon_knife_push	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_ruby_marbleized_light_png.vtex_c
+516	weapon_knife_push	619	am_sapphire_marbleized_b	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_am_sapphire_marbleized_b_light_png.vtex_c
+516	weapon_knife_push	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_push_am_zebra_light_png.vtex_c
+516	weapon_knife_push	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_push_an_tiger_orange_light_png.vtex_c
+516	weapon_knife_push	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_push_aq_blued_light_png.vtex_c
+516	weapon_knife_push	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_push_aq_blued_knife_light_png.vtex_c
+516	weapon_knife_push	411	aq_damascus_90	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_push_aq_damascus_90_light_png.vtex_c
+516	weapon_knife_push	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_push_aq_forced_light_png.vtex_c
+516	weapon_knife_push	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_push_aq_forced_knife_light_png.vtex_c
+516	weapon_knife_push	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_push_aq_oiled_light_png.vtex_c
+516	weapon_knife_push	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_push_aq_oiled_knife_light_png.vtex_c
+516	weapon_knife_push	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_push_aq_steel_knife_light_png.vtex_c
+516	weapon_knife_push	1108	cu_push_lore	Lore	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_push_cu_push_lore_light_png.vtex_c
+516	weapon_knife_push	1118	gs_push_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_knife_push_gs_push_autotronic_light_png.vtex_c
+516	weapon_knife_push	1113	gs_push_black_laminate	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_push_gs_push_black_laminate_light_png.vtex_c
+516	weapon_knife_push	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_hy_ddpat_light_png.vtex_c
+516	weapon_knife_push	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_hy_ddpat_knife_light_png.vtex_c
+516	weapon_knife_push	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_hy_forest_boreal_light_png.vtex_c
+516	weapon_knife_push	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_hy_forest_boreal_knife_light_png.vtex_c
+516	weapon_knife_push	579	hy_ocean_knife_90	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_push_hy_ocean_knife_90_light_png.vtex_c
+516	weapon_knife_push	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_hy_webs_light_png.vtex_c
+516	weapon_knife_push	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_hy_webs_knife_light_png.vtex_c
+516	weapon_knife_push	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_so_night_light_png.vtex_c
+516	weapon_knife_push	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_so_purple_light_png.vtex_c
+516	weapon_knife_push	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_sp_dapple_light_png.vtex_c
+516	weapon_knife_push	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_sp_mesh_tan_light_png.vtex_c
+516	weapon_knife_push	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_push_sp_tape_urban_light_png.vtex_c
+525	weapon_knife_skeleton	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_aa_fade_light_png.vtex_c
+525	weapon_knife_skeleton	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_am_blackpearl_marbleized_light_png.vtex_c
+525	weapon_knife_skeleton	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_am_doppler_phase1_light_png.vtex_c
+525	weapon_knife_skeleton	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_am_doppler_phase2_light_png.vtex_c
+525	weapon_knife_skeleton	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_am_doppler_phase3_light_png.vtex_c
+525	weapon_knife_skeleton	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_am_doppler_phase4_light_png.vtex_c
+525	weapon_knife_skeleton	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_am_marble_fade_light_png.vtex_c
+525	weapon_knife_skeleton	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_am_ruby_marbleized_light_png.vtex_c
+525	weapon_knife_skeleton	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_am_sapphire_marbleized_light_png.vtex_c
+525	weapon_knife_skeleton	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_am_zebra_light_png.vtex_c
+525	weapon_knife_skeleton	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_an_tiger_orange_light_png.vtex_c
+525	weapon_knife_skeleton	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_aq_blued_light_png.vtex_c
+525	weapon_knife_skeleton	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_aq_blued_knife_light_png.vtex_c
+525	weapon_knife_skeleton	410	aq_damascus	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_aq_damascus_light_png.vtex_c
+525	weapon_knife_skeleton	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_aq_forced_light_png.vtex_c
+525	weapon_knife_skeleton	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_aq_forced_knife_light_png.vtex_c
+525	weapon_knife_skeleton	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_aq_oiled_light_png.vtex_c
+525	weapon_knife_skeleton	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_aq_oiled_knife_light_png.vtex_c
+525	weapon_knife_skeleton	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_skeleton_aq_steel_knife_light_png.vtex_c
+525	weapon_knife_skeleton	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_hy_ddpat_light_png.vtex_c
+525	weapon_knife_skeleton	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_hy_ddpat_knife_light_png.vtex_c
+525	weapon_knife_skeleton	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_hy_forest_boreal_light_png.vtex_c
+525	weapon_knife_skeleton	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_hy_forest_boreal_knife_light_png.vtex_c
+525	weapon_knife_skeleton	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_hy_webs_light_png.vtex_c
+525	weapon_knife_skeleton	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_hy_webs_knife_light_png.vtex_c
+525	weapon_knife_skeleton	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_so_purple_light_png.vtex_c
+525	weapon_knife_skeleton	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_sp_dapple_light_png.vtex_c
+525	weapon_knife_skeleton	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_sp_mesh_tan_light_png.vtex_c
+525	weapon_knife_skeleton	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_sp_nightstripe_light_png.vtex_c
+525	weapon_knife_skeleton	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_skeleton_sp_tape_urban_light_png.vtex_c
+522	weapon_knife_stiletto	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_aa_fade_light_png.vtex_c
+522	weapon_knife_stiletto	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_am_blackpearl_marbleized_light_png.vtex_c
+522	weapon_knife_stiletto	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_am_doppler_phase1_light_png.vtex_c
+522	weapon_knife_stiletto	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_am_doppler_phase2_light_png.vtex_c
+522	weapon_knife_stiletto	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_am_doppler_phase3_light_png.vtex_c
+522	weapon_knife_stiletto	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_am_doppler_phase4_light_png.vtex_c
+522	weapon_knife_stiletto	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_am_marble_fade_light_png.vtex_c
+522	weapon_knife_stiletto	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_am_ruby_marbleized_light_png.vtex_c
+522	weapon_knife_stiletto	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_am_sapphire_marbleized_light_png.vtex_c
+522	weapon_knife_stiletto	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_am_zebra_light_png.vtex_c
+522	weapon_knife_stiletto	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_an_tiger_orange_light_png.vtex_c
+522	weapon_knife_stiletto	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_aq_blued_light_png.vtex_c
+522	weapon_knife_stiletto	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_aq_blued_knife_light_png.vtex_c
+522	weapon_knife_stiletto	857	aq_damascus_prisma	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_aq_damascus_prisma_light_png.vtex_c
+522	weapon_knife_stiletto	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_aq_forced_light_png.vtex_c
+522	weapon_knife_stiletto	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_aq_forced_knife_light_png.vtex_c
+522	weapon_knife_stiletto	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_aq_oiled_light_png.vtex_c
+522	weapon_knife_stiletto	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_aq_oiled_knife_light_png.vtex_c
+522	weapon_knife_stiletto	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_stiletto_aq_steel_knife_light_png.vtex_c
+522	weapon_knife_stiletto	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_hy_ddpat_light_png.vtex_c
+522	weapon_knife_stiletto	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_hy_ddpat_knife_light_png.vtex_c
+522	weapon_knife_stiletto	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_hy_forest_boreal_light_png.vtex_c
+522	weapon_knife_stiletto	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_hy_forest_boreal_knife_light_png.vtex_c
+522	weapon_knife_stiletto	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_hy_webs_light_png.vtex_c
+522	weapon_knife_stiletto	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_hy_webs_knife_light_png.vtex_c
+522	weapon_knife_stiletto	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_so_purple_light_png.vtex_c
+522	weapon_knife_stiletto	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_sp_dapple_light_png.vtex_c
+522	weapon_knife_stiletto	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_sp_mesh_tan_light_png.vtex_c
+522	weapon_knife_stiletto	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_sp_nightstripe_light_png.vtex_c
+522	weapon_knife_stiletto	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_stiletto_sp_tape_urban_light_png.vtex_c
+514	weapon_knife_survival_bowie	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_aa_fade_light_png.vtex_c
+514	weapon_knife_survival_bowie	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_blackpearl_marbleized_light_png.vtex_c
+514	weapon_knife_survival_bowie	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_doppler_phase1_light_png.vtex_c
+514	weapon_knife_survival_bowie	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_doppler_phase2_light_png.vtex_c
+514	weapon_knife_survival_bowie	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_doppler_phase3_light_png.vtex_c
+514	weapon_knife_survival_bowie	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_doppler_phase4_light_png.vtex_c
+514	weapon_knife_survival_bowie	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_emerald_marbleized_light_png.vtex_c
+514	weapon_knife_survival_bowie	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_gamma_doppler_phase1_light_png.vtex_c
+514	weapon_knife_survival_bowie	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_gamma_doppler_phase2_light_png.vtex_c
+514	weapon_knife_survival_bowie	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_gamma_doppler_phase3_light_png.vtex_c
+514	weapon_knife_survival_bowie	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_gamma_doppler_phase4_light_png.vtex_c
+514	weapon_knife_survival_bowie	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_marble_fade_light_png.vtex_c
+514	weapon_knife_survival_bowie	581	am_marked_up_90	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_marked_up_90_light_png.vtex_c
+514	weapon_knife_survival_bowie	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_ruby_marbleized_light_png.vtex_c
+514	weapon_knife_survival_bowie	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_sapphire_marbleized_light_png.vtex_c
+514	weapon_knife_survival_bowie	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_am_zebra_light_png.vtex_c
+514	weapon_knife_survival_bowie	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_an_tiger_orange_light_png.vtex_c
+514	weapon_knife_survival_bowie	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_aq_blued_light_png.vtex_c
+514	weapon_knife_survival_bowie	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_aq_blued_knife_light_png.vtex_c
+514	weapon_knife_survival_bowie	411	aq_damascus_90	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_aq_damascus_90_light_png.vtex_c
+514	weapon_knife_survival_bowie	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_aq_forced_light_png.vtex_c
+514	weapon_knife_survival_bowie	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_aq_forced_knife_light_png.vtex_c
+514	weapon_knife_survival_bowie	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_aq_oiled_light_png.vtex_c
+514	weapon_knife_survival_bowie	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_aq_oiled_knife_light_png.vtex_c
+514	weapon_knife_survival_bowie	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_aq_steel_knife_light_png.vtex_c
+514	weapon_knife_survival_bowie	1104	cu_bowie_lore	Lore	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_cu_bowie_lore_light_png.vtex_c
+514	weapon_knife_survival_bowie	1114	gs_bowie_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_gs_bowie_autotronic_light_png.vtex_c
+514	weapon_knife_survival_bowie	1109	gs_bowie_black_laminate	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_gs_bowie_black_laminate_light_png.vtex_c
+514	weapon_knife_survival_bowie	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_hy_ddpat_light_png.vtex_c
+514	weapon_knife_survival_bowie	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_hy_ddpat_knife_light_png.vtex_c
+514	weapon_knife_survival_bowie	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_hy_forest_boreal_light_png.vtex_c
+514	weapon_knife_survival_bowie	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_hy_forest_boreal_knife_light_png.vtex_c
+514	weapon_knife_survival_bowie	579	hy_ocean_knife_90	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_hy_ocean_knife_90_light_png.vtex_c
+514	weapon_knife_survival_bowie	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_hy_webs_light_png.vtex_c
+514	weapon_knife_survival_bowie	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_hy_webs_knife_light_png.vtex_c
+514	weapon_knife_survival_bowie	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_so_night_light_png.vtex_c
+514	weapon_knife_survival_bowie	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_so_purple_light_png.vtex_c
+514	weapon_knife_survival_bowie	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_sp_dapple_light_png.vtex_c
+514	weapon_knife_survival_bowie	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_sp_mesh_tan_light_png.vtex_c
+514	weapon_knife_survival_bowie	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_survival_bowie_sp_tape_urban_light_png.vtex_c
+509	weapon_knife_tactical	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_aa_fade_light_png.vtex_c
+509	weapon_knife_tactical	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_blackpearl_marbleized_light_png.vtex_c
+509	weapon_knife_tactical	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_doppler_phase1_light_png.vtex_c
+509	weapon_knife_tactical	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_doppler_phase2_light_png.vtex_c
+509	weapon_knife_tactical	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_doppler_phase3_light_png.vtex_c
+509	weapon_knife_tactical	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_doppler_phase4_light_png.vtex_c
+509	weapon_knife_tactical	568	am_emerald_marbleized	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_emerald_marbleized_light_png.vtex_c
+509	weapon_knife_tactical	569	am_gamma_doppler_phase1	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_gamma_doppler_phase1_light_png.vtex_c
+509	weapon_knife_tactical	570	am_gamma_doppler_phase2	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_gamma_doppler_phase2_light_png.vtex_c
+509	weapon_knife_tactical	571	am_gamma_doppler_phase3	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_gamma_doppler_phase3_light_png.vtex_c
+509	weapon_knife_tactical	572	am_gamma_doppler_phase4	Gamma Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_gamma_doppler_phase4_light_png.vtex_c
+509	weapon_knife_tactical	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_marble_fade_light_png.vtex_c
+509	weapon_knife_tactical	581	am_marked_up_90	Freehand	ancient	0.000000	0.480000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_marked_up_90_light_png.vtex_c
+509	weapon_knife_tactical	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_ruby_marbleized_light_png.vtex_c
+509	weapon_knife_tactical	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_sapphire_marbleized_light_png.vtex_c
+509	weapon_knife_tactical	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_tactical_am_zebra_light_png.vtex_c
+509	weapon_knife_tactical	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_tactical_an_tiger_orange_light_png.vtex_c
+509	weapon_knife_tactical	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_tactical_aq_blued_light_png.vtex_c
+509	weapon_knife_tactical	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_tactical_aq_blued_knife_light_png.vtex_c
+509	weapon_knife_tactical	411	aq_damascus_90	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_tactical_aq_damascus_90_light_png.vtex_c
+509	weapon_knife_tactical	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_tactical_aq_forced_light_png.vtex_c
+509	weapon_knife_tactical	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_tactical_aq_forced_knife_light_png.vtex_c
+509	weapon_knife_tactical	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_tactical_aq_oiled_light_png.vtex_c
+509	weapon_knife_tactical	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_tactical_aq_oiled_knife_light_png.vtex_c
+509	weapon_knife_tactical	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_tactical_aq_steel_knife_light_png.vtex_c
+509	weapon_knife_tactical	1107	cu_huntsman_lore	Lore	ancient	0.000000	0.650000	0	panorama/images/econ/default_generated/weapon_knife_tactical_cu_huntsman_lore_light_png.vtex_c
+509	weapon_knife_tactical	620	cu_purple_huntsman	Ultraviolet	ancient	0.060000	0.800000	0	panorama/images/econ/default_generated/weapon_knife_tactical_cu_purple_huntsman_light_png.vtex_c
+509	weapon_knife_tactical	1117	gs_huntsman_autotronic	Autotronic	ancient	0.000000	0.850000	0	panorama/images/econ/default_generated/weapon_knife_tactical_gs_huntsman_autotronic_light_png.vtex_c
+509	weapon_knife_tactical	1112	gs_huntsman_black_laminate	Black Laminate	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_tactical_gs_huntsman_black_laminate_light_png.vtex_c
+509	weapon_knife_tactical	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_hy_ddpat_light_png.vtex_c
+509	weapon_knife_tactical	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_hy_ddpat_knife_light_png.vtex_c
+509	weapon_knife_tactical	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_hy_forest_boreal_light_png.vtex_c
+509	weapon_knife_tactical	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_hy_forest_boreal_knife_light_png.vtex_c
+509	weapon_knife_tactical	579	hy_ocean_knife_90	Bright Water	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_tactical_hy_ocean_knife_90_light_png.vtex_c
+509	weapon_knife_tactical	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_hy_webs_light_png.vtex_c
+509	weapon_knife_tactical	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_hy_webs_knife_light_png.vtex_c
+509	weapon_knife_tactical	40	so_night	Night	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_so_night_light_png.vtex_c
+509	weapon_knife_tactical	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_sp_dapple_light_png.vtex_c
+509	weapon_knife_tactical	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_sp_mesh_tan_light_png.vtex_c
+509	weapon_knife_tactical	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_tactical_sp_tape_urban_light_png.vtex_c
+519	weapon_knife_ursus	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_aa_fade_light_png.vtex_c
+519	weapon_knife_ursus	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_am_blackpearl_marbleized_light_png.vtex_c
+519	weapon_knife_ursus	418	am_doppler_phase1	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_am_doppler_phase1_light_png.vtex_c
+519	weapon_knife_ursus	419	am_doppler_phase2	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_am_doppler_phase2_light_png.vtex_c
+519	weapon_knife_ursus	420	am_doppler_phase3	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_am_doppler_phase3_light_png.vtex_c
+519	weapon_knife_ursus	421	am_doppler_phase4	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_am_doppler_phase4_light_png.vtex_c
+519	weapon_knife_ursus	413	am_marble_fade	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_am_marble_fade_light_png.vtex_c
+519	weapon_knife_ursus	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_am_ruby_marbleized_light_png.vtex_c
+519	weapon_knife_ursus	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_am_sapphire_marbleized_light_png.vtex_c
+519	weapon_knife_ursus	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_ursus_am_zebra_light_png.vtex_c
+519	weapon_knife_ursus	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_ursus_an_tiger_orange_light_png.vtex_c
+519	weapon_knife_ursus	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_ursus_aq_blued_light_png.vtex_c
+519	weapon_knife_ursus	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_ursus_aq_blued_knife_light_png.vtex_c
+519	weapon_knife_ursus	857	aq_damascus_prisma	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_ursus_aq_damascus_prisma_light_png.vtex_c
+519	weapon_knife_ursus	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_ursus_aq_forced_light_png.vtex_c
+519	weapon_knife_ursus	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_ursus_aq_forced_knife_light_png.vtex_c
+519	weapon_knife_ursus	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_ursus_aq_oiled_light_png.vtex_c
+519	weapon_knife_ursus	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_ursus_aq_oiled_knife_light_png.vtex_c
+519	weapon_knife_ursus	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_ursus_aq_steel_knife_light_png.vtex_c
+519	weapon_knife_ursus	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_hy_ddpat_light_png.vtex_c
+519	weapon_knife_ursus	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_hy_ddpat_knife_light_png.vtex_c
+519	weapon_knife_ursus	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_hy_forest_boreal_light_png.vtex_c
+519	weapon_knife_ursus	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_hy_forest_boreal_knife_light_png.vtex_c
+519	weapon_knife_ursus	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_hy_webs_light_png.vtex_c
+519	weapon_knife_ursus	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_hy_webs_knife_light_png.vtex_c
+519	weapon_knife_ursus	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_so_purple_light_png.vtex_c
+519	weapon_knife_ursus	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_sp_dapple_light_png.vtex_c
+519	weapon_knife_ursus	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_sp_mesh_tan_light_png.vtex_c
+519	weapon_knife_ursus	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_sp_nightstripe_light_png.vtex_c
+519	weapon_knife_ursus	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_ursus_sp_tape_urban_light_png.vtex_c
+523	weapon_knife_widowmaker	38	aa_fade	Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_aa_fade_light_png.vtex_c
+523	weapon_knife_widowmaker	417	am_blackpearl_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_am_blackpearl_marbleized_light_png.vtex_c
+523	weapon_knife_widowmaker	852	am_doppler_phase1_widow	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_am_doppler_phase1_widow_light_png.vtex_c
+523	weapon_knife_widowmaker	853	am_doppler_phase2_widow	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_am_doppler_phase2_widow_light_png.vtex_c
+523	weapon_knife_widowmaker	854	am_doppler_phase3_widow	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_am_doppler_phase3_widow_light_png.vtex_c
+523	weapon_knife_widowmaker	855	am_doppler_phase4_widow	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_am_doppler_phase4_widow_light_png.vtex_c
+523	weapon_knife_widowmaker	856	am_marble_fade_widow	Marble Fade	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_am_marble_fade_widow_light_png.vtex_c
+523	weapon_knife_widowmaker	415	am_ruby_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_am_ruby_marbleized_light_png.vtex_c
+523	weapon_knife_widowmaker	416	am_sapphire_marbleized	Doppler	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_am_sapphire_marbleized_light_png.vtex_c
+523	weapon_knife_widowmaker	59	am_zebra	Slaughter	ancient	0.010000	0.260000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_am_zebra_light_png.vtex_c
+523	weapon_knife_widowmaker	409	an_tiger_orange	Tiger Tooth	ancient	0.000000	0.080000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_an_tiger_orange_light_png.vtex_c
+523	weapon_knife_widowmaker	42	aq_blued	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_aq_blued_light_png.vtex_c
+523	weapon_knife_widowmaker	1480	aq_blued_knife	Blue Steel	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_aq_blued_knife_light_png.vtex_c
+523	weapon_knife_widowmaker	858	aq_damascus_widow	Damascus Steel	ancient	0.000000	0.500000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_aq_damascus_widow_light_png.vtex_c
+523	weapon_knife_widowmaker	43	aq_forced	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_aq_forced_light_png.vtex_c
+523	weapon_knife_widowmaker	1481	aq_forced_knife	Stained	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_aq_forced_knife_light_png.vtex_c
+523	weapon_knife_widowmaker	44	aq_oiled	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_aq_oiled_light_png.vtex_c
+523	weapon_knife_widowmaker	1482	aq_oiled_knife	Case Hardened	ancient	0.000000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_aq_oiled_knife_light_png.vtex_c
+523	weapon_knife_widowmaker	414	aq_steel_knife	Rust Coat	ancient	0.400000	1.000000	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_aq_steel_knife_light_png.vtex_c
+523	weapon_knife_widowmaker	5	hy_ddpat	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_hy_ddpat_light_png.vtex_c
+523	weapon_knife_widowmaker	1478	hy_ddpat_knife	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_hy_ddpat_knife_light_png.vtex_c
+523	weapon_knife_widowmaker	77	hy_forest_boreal	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_hy_forest_boreal_light_png.vtex_c
+523	weapon_knife_widowmaker	1483	hy_forest_boreal_knife	Boreal Forest	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_hy_forest_boreal_knife_light_png.vtex_c
+523	weapon_knife_widowmaker	12	hy_webs	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_hy_webs_light_png.vtex_c
+523	weapon_knife_widowmaker	1479	hy_webs_knife	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_hy_webs_knife_light_png.vtex_c
+523	weapon_knife_widowmaker	98	so_purple	Ultraviolet	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_so_purple_light_png.vtex_c
+523	weapon_knife_widowmaker	175	sp_dapple	Scorched	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_sp_dapple_light_png.vtex_c
+523	weapon_knife_widowmaker	72	sp_mesh_tan	Safari Mesh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_sp_mesh_tan_light_png.vtex_c
+523	weapon_knife_widowmaker	735	sp_nightstripe	Night Stripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_sp_nightstripe_light_png.vtex_c
+523	weapon_knife_widowmaker	143	sp_tape_urban	Urban Masked	ancient	0.06	0.80	0	panorama/images/econ/default_generated/weapon_knife_widowmaker_sp_tape_urban_light_png.vtex_c

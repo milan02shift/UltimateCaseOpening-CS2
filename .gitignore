@@ -1,0 +1,23 @@
+# build output
+/UCOLoader/src/bin/
+/UCOLoader/src/obj/
+UCOLoader/addons/counterstrikesharp/plugins/
+__pycache__/
+
+# secrets and data of a running site - never in git
+UCOWebsite/site/app/config.php
+UCOWebsite/site/var/*
+!UCOWebsite/site/var/.gitkeep
+/UCOLoader/addons/counterstrikesharp/configs/
+
+# game pictures: made on your machine by UCOWebsite/tools/setup_pictures.py, they belong to Valve
+UCOWebsite/site/public/img/econ/*
+!UCOWebsite/site/public/img/econ/case_pics/
+UCOWebsite/site/public/img/xp/
+UCOWebsite/site/public/img/maps/
+UCOWebsite/site/public/img/games/
+UCOWebsite/site/public/assets/img/care_package.svg
+UCOWebsite/tools/_pics_tmp/
+
+# market price lists (UCOWebsite/tools/fetch_prices.py)
+UCOWebsite/prices_base/

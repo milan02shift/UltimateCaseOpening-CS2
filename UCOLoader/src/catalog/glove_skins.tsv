@@ -1,0 +1,95 @@
+defindex	class	paint_id	paint_name	english	rarity	wear_min	wear_max	in_lootlist	picture
+5032	leather_handwraps	10010	handwrap_camo_grey	Spruce DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_camo_grey_light_png.vtex_c
+5032	leather_handwraps	10081	handwrap_fabric_houndstooth_orange	Desert Shamagh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_fabric_houndstooth_orange_light_png.vtex_c
+5032	leather_handwraps	10036	handwrap_fabric_orange_camo	Badlands	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_fabric_orange_camo_light_png.vtex_c
+5032	leather_handwraps	10009	handwrap_leathery	Leather	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_leathery_light_png.vtex_c
+5032	leather_handwraps	10084	handwrap_leathery_caution	CAUTION!	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_leathery_caution_light_png.vtex_c
+5032	leather_handwraps	10055	handwrap_leathery_ducttape	Duct Tape	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_leathery_ducttape_light_png.vtex_c
+5032	leather_handwraps	10053	handwrap_leathery_fabric_blue_skulls	Cobalt Skulls	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_leathery_fabric_blue_skulls_light_png.vtex_c
+5032	leather_handwraps	10054	handwrap_leathery_fabric_geometric_blue	Overprint	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_leathery_fabric_geometric_blue_light_png.vtex_c
+5032	leather_handwraps	10082	handwrap_leathery_fabric_giraffe	Giraffe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_leathery_fabric_giraffe_light_png.vtex_c
+5032	leather_handwraps	10056	handwrap_leathery_fabric_green_camo	Arboreal	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_leathery_fabric_green_camo_light_png.vtex_c
+5032	leather_handwraps	10083	handwrap_leathery_snakeskin_orange	Constrictor	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_leathery_snakeskin_orange_light_png.vtex_c
+5032	leather_handwraps	10021	handwrap_red_slaughter	Slaughter	ancient	0.06	0.80	0	panorama/images/econ/default_generated/leather_handwraps_handwrap_red_slaughter_light_png.vtex_c
+5033	motorcycle_gloves	10024	motorcycle_basic_black	Eclipse	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_basic_black_light_png.vtex_c
+5033	motorcycle_gloves	10050	motorcycle_basic_green_orange	Turtle	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_basic_green_orange_light_png.vtex_c
+5033	motorcycle_gloves	10079	motorcycle_carbonfiber_red	Blood Pressure	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_carbonfiber_red_light_png.vtex_c
+5033	motorcycle_gloves	10077	motorcycle_checker_flag_blue_green	Finish Line	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_checker_flag_blue_green_light_png.vtex_c
+5033	motorcycle_gloves	10049	motorcycle_choco_boom	POW!	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_choco_boom_light_png.vtex_c
+5033	motorcycle_gloves	10080	motorcycle_commando_ksk	3rd Commando Company	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_commando_ksk_light_png.vtex_c
+5033	motorcycle_gloves	10026	motorcycle_mint_triangle	Spearmint	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_mint_triangle_light_png.vtex_c
+5033	motorcycle_gloves	10027	motorcycle_mono_boom	Boom!	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_mono_boom_light_png.vtex_c
+5033	motorcycle_gloves	10078	motorcycle_smoke	Smoke Out	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_smoke_light_png.vtex_c
+5033	motorcycle_gloves	10028	motorcycle_triangle_blue	Cool Mint	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_triangle_blue_light_png.vtex_c
+5033	motorcycle_gloves	10052	motorcycle_trigrid_blue	Polygon	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_trigrid_blue_light_png.vtex_c
+5033	motorcycle_gloves	10051	motorcycle_yellow_camo	Transport	ancient	0.06	0.80	0	panorama/images/econ/default_generated/motorcycle_gloves_motorcycle_yellow_camo_light_png.vtex_c
+5031	slick_gloves	1399	glove_driver_brocade_crane_red	Brocade Crane	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_glove_driver_brocade_crane_red_light_png.vtex_c
+5031	slick_gloves	1400	glove_driver_brocade_flower_red	Brocade Flowers	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_glove_driver_brocade_flower_red_light_png.vtex_c
+5031	slick_gloves	1401	glove_driver_dragon_scale_red	Dragon Fists	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_glove_driver_dragon_scale_red_light_png.vtex_c
+5031	slick_gloves	1402	glove_driver_embroidered_flowers_teal	Garden	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_glove_driver_embroidered_flowers_teal_light_png.vtex_c
+5031	slick_gloves	1439	glove_driver_knit_argyle_green	Hand Sweaters	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_glove_driver_knit_argyle_green_light_png.vtex_c
+5031	slick_gloves	1412	glove_driver_ostrich_purple	Plum Quill	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_glove_driver_ostrich_purple_light_png.vtex_c
+5031	slick_gloves	1404	glove_driver_scallop_metallic_blue	Seigaiha	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_glove_driver_scallop_metallic_blue_light_png.vtex_c
+5031	slick_gloves	1398	glove_driver_silk_dragon_white	Wave Chaser	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_glove_driver_silk_dragon_white_light_png.vtex_c
+5031	slick_gloves	10013	slick_black	Lunar Weave	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_black_light_png.vtex_c
+5031	slick_gloves	10070	slick_jaguar_white	Snow Leopard	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_jaguar_white_light_png.vtex_c
+5031	slick_gloves	10071	slick_jaguar_yellow	Queen Jaguar	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_jaguar_yellow_light_png.vtex_c
+5031	slick_gloves	10015	slick_military	Convoy	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_military_light_png.vtex_c
+5031	slick_gloves	10042	slick_plaid_purple	Imperial Plaid	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_plaid_purple_light_png.vtex_c
+5031	slick_gloves	10016	slick_red	Crimson Weave	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_red_light_png.vtex_c
+5031	slick_gloves	10069	slick_rezan	Rezan the Red	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_rezan_light_png.vtex_c
+5031	slick_gloves	10041	slick_snakeskin_white	King Snake	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_snakeskin_white_light_png.vtex_c
+5031	slick_gloves	10040	slick_snakeskin_yellow	Diamondback	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_snakeskin_yellow_light_png.vtex_c
+5031	slick_gloves	10043	slick_stitched_black_orange	Overtake	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_stitched_black_orange_light_png.vtex_c
+5031	slick_gloves	10072	slick_stitched_black_white	Black Tie	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_stitched_black_white_light_png.vtex_c
+5031	slick_gloves	10044	slick_stitched_green_grey	Racing Green	ancient	0.06	0.80	0	panorama/images/econ/default_generated/slick_gloves_slick_stitched_green_grey_light_png.vtex_c
+5034	specialist_gloves	1413	glove_specialist_abstract_green	Lime Polycam	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_glove_specialist_abstract_green_light_png.vtex_c
+5034	specialist_gloves	1440	glove_specialist_dragon_blue	Cloud Chaser	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_glove_specialist_dragon_blue_light_png.vtex_c
+5034	specialist_gloves	1414	glove_specialist_graffiti_black	Blackbook	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_glove_specialist_graffiti_black_light_png.vtex_c
+5034	specialist_gloves	1415	glove_specialist_quilted_black	Chocolate Chesterfield	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_glove_specialist_quilted_black_light_png.vtex_c
+5034	specialist_gloves	1438	glove_specialist_quilted_white	Pillow Punchers	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_glove_specialist_quilted_white_light_png.vtex_c
+5034	specialist_gloves	1416	glove_specialist_sunburst_red	Sunburst	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_glove_specialist_sunburst_red_light_png.vtex_c
+5034	specialist_gloves	1437	glove_specialist_wave_blue	Big Swell	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_glove_specialist_wave_blue_light_png.vtex_c
+5034	specialist_gloves	10030	specialist_ddpat_green_camo	Forest DDPAT	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_ddpat_green_camo_light_png.vtex_c
+5034	specialist_gloves	10034	specialist_emerald_web	Emerald Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_emerald_web_light_png.vtex_c
+5034	specialist_gloves	10063	specialist_fade	Fade	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_fade_light_png.vtex_c
+5034	specialist_gloves	10068	specialist_fbi	Field Agent	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_fbi_light_png.vtex_c
+5034	specialist_gloves	10062	specialist_forest_brown	Buckshot	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_forest_brown_light_png.vtex_c
+5034	specialist_gloves	10033	specialist_kimono_diamonds_red	Crimson Kimono	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_kimono_diamonds_red_light_png.vtex_c
+5034	specialist_gloves	10065	specialist_marble_fade	Marble Fade	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_marble_fade_light_png.vtex_c
+5034	specialist_gloves	10035	specialist_orange_white	Foundation	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_orange_white_light_png.vtex_c
+5034	specialist_gloves	10066	specialist_ricksaw_camo	Lt. Commander	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_ricksaw_camo_light_png.vtex_c
+5034	specialist_gloves	10067	specialist_tiger_orange	Tiger Strike	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_tiger_orange_light_png.vtex_c
+5034	specialist_gloves	10061	specialist_webs_red	Crimson Web	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_webs_red_light_png.vtex_c
+5034	specialist_gloves	10064	specialist_winterhex	Mogul	ancient	0.06	0.80	0	panorama/images/econ/default_generated/specialist_gloves_specialist_winterhex_light_png.vtex_c
+5030	sporty_gloves	1405	glove_sport_beadwork_diamonds_purple	Violet Beadwork	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_glove_sport_beadwork_diamonds_purple_light_png.vtex_c
+5030	sporty_gloves	1406	glove_sport_camo_winter	Frosty	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_glove_sport_camo_winter_light_png.vtex_c
+5030	sporty_gloves	1407	glove_sport_flames_orange	Blaze	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_glove_sport_flames_orange_light_png.vtex_c
+5030	sporty_gloves	1408	glove_sport_pinstripe_black	Creme Pinstripe	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_glove_sport_pinstripe_black_light_png.vtex_c
+5030	sporty_gloves	1409	glove_sport_racer_red	Red Racer	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_glove_sport_racer_red_light_png.vtex_c
+5030	sporty_gloves	1410	glove_sport_tech_gradient_bright	Ultra Violent	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_glove_sport_tech_gradient_bright_light_png.vtex_c
+5030	sporty_gloves	1417	glove_sport_velvet_red	Occult	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_glove_sport_velvet_red_light_png.vtex_c
+5030	sporty_gloves	10047	sporty_black_webbing_yellow	Omega	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_black_webbing_yellow_light_png.vtex_c
+5030	sporty_gloves	10048	sporty_blue_pink	Vice	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_blue_pink_light_png.vtex_c
+5030	sporty_gloves	10038	sporty_green	Hedge Maze	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_green_light_png.vtex_c
+5030	sporty_gloves	10075	sporty_houndstooth_red	Scarlet Shamagh	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_houndstooth_red_light_png.vtex_c
+5030	sporty_gloves	10074	sporty_hunter	Big Game	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_hunter_light_png.vtex_c
+5030	sporty_gloves	10076	sporty_jaguar	Nocts	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_jaguar_light_png.vtex_c
+5030	sporty_gloves	10018	sporty_light_blue	Superconductor	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_light_blue_light_png.vtex_c
+5030	sporty_gloves	10019	sporty_military	Arid	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_military_light_png.vtex_c
+5030	sporty_gloves	10045	sporty_poison_frog_blue_white	Amphibious	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_poison_frog_blue_white_light_png.vtex_c
+5030	sporty_gloves	10046	sporty_poison_frog_red_green	Bronze Morph	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_poison_frog_red_green_light_png.vtex_c
+5030	sporty_gloves	10037	sporty_purple	Pandora's Box	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_purple_light_png.vtex_c
+5030	sporty_gloves	10073	sporty_slingshot	Slingshot	ancient	0.06	0.80	0	panorama/images/econ/default_generated/sporty_gloves_sporty_slingshot_light_png.vtex_c
+5027	studded_bloodhound_gloves	10006	bloodhound_black_silver	Charred	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_bloodhound_gloves_bloodhound_black_silver_light_png.vtex_c
+5027	studded_bloodhound_gloves	10039	bloodhound_guerrilla	Guerrilla	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_bloodhound_gloves_bloodhound_guerrilla_light_png.vtex_c
+5027	studded_bloodhound_gloves	10008	bloodhound_metallic	Bronzed	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_bloodhound_gloves_bloodhound_metallic_light_png.vtex_c
+5027	studded_bloodhound_gloves	10007	bloodhound_snakeskin_brass	Snakebite	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_bloodhound_gloves_bloodhound_snakeskin_brass_light_png.vtex_c
+4725	studded_brokenfang_gloves	10087	operation10_floral	Needle Point	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_brokenfang_gloves_operation10_floral_light_png.vtex_c
+4725	studded_brokenfang_gloves	10085	operation10_metalic_green	Jade	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_brokenfang_gloves_operation10_metalic_green_light_png.vtex_c
+4725	studded_brokenfang_gloves	10086	operation10_poison_frog_black_yellow	Yellow-banded	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_brokenfang_gloves_operation10_poison_frog_black_yellow_light_png.vtex_c
+4725	studded_brokenfang_gloves	10088	operation10_snakeskin_black	Unhinged	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_brokenfang_gloves_operation10_snakeskin_black_light_png.vtex_c
+5035	studded_hydra_gloves	10057	bloodhound_hydra_black_green	Emerald	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_hydra_gloves_bloodhound_hydra_black_green_light_png.vtex_c
+5035	studded_hydra_gloves	10060	bloodhound_hydra_case_hardened	Case Hardened	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_hydra_gloves_bloodhound_hydra_case_hardened_light_png.vtex_c
+5035	studded_hydra_gloves	10058	bloodhound_hydra_green_leather_mesh_brass	Mangrove	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_hydra_gloves_bloodhound_hydra_green_leather_mesh_brass_light_png.vtex_c
+5035	studded_hydra_gloves	10059	bloodhound_hydra_snakeskin_brass	Rattler	ancient	0.06	0.80	0	panorama/images/econ/default_generated/studded_hydra_gloves_bloodhound_hydra_snakeskin_brass_light_png.vtex_c

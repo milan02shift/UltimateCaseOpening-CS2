@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- UCO Loader for CS2 (mln&Clody): the game part of Ultimate Case Opening; the website does everything else.
+       dotnet build UCOLoader/src -c Release   ->  UCOLoader/addons/... = ready to copy over game/csgo of the server.
+       catalog\*.tsv = item tables made from the CS2 game files by UCOWebsite/tools/uco_update.py. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>UCOLoader</AssemblyName>
+    <RootNamespace>UCOLoader</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <PluginOutDir>$(MSBuildProjectDirectory)/../addons/counterstrikesharp/plugins/UCOLoader/</PluginOutDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- the API comes with CounterStrikeSharp on the server: never copied next to the plugin -->
+    <PackageReference Include="CounterStrikeSharp.API" Version="1.0.381" ExcludeAssets="runtime" PrivateAssets="all" />
+    <PackageReference Include="MySqlConnector" Version="3.0.0" />
+  </ItemGroup>
+  <Target Name="PluginLayout" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
+    <ItemGroup>
+      <PluginFile Include="$(OutDir)UCOLoader.dll;$(OutDir)MySqlConnector.dll" />
+      <Catalog Include="catalog/*.tsv" />
+    </ItemGroup>
+    <Copy SourceFiles="@(PluginFile)" DestinationFolder="$(PluginOutDir)" />
+    <Copy SourceFiles="@(Catalog)" DestinationFolder="$(PluginOutDir)catalog/" />
+    <Message Importance="high" Text="Plugin: $(PluginOutDir)" />
+  </Target>
+</Project>

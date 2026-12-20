@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- own site logo (mln&Clody): hexagon badge with a case star -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c9d3dd"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4.5 55.5 18v28L32 59.5 8.5 46V18z" fill="rgba(0,0,0,.18)" stroke="url(#g)" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="17" y="24" width="30" height="20" rx="2.5" fill="none" stroke="url(#g)" stroke-width="4"/>
+  <path d="M17 31h30" stroke="url(#g)" stroke-width="3"/>
+  <path d="M27 24v-3.5a5 5 0 0 1 10 0V24" fill="none" stroke="url(#g)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M32 34.2l1.7 3.4 3.7.5-2.7 2.6.7 3.7L32 42.6l-3.4 1.8.7-3.7-2.7-2.6 3.7-.5z" fill="#e8b74a"/>
+</svg>

@@ -1,0 +1,144 @@
+id	name	english	kind	rarity	highlight_reel	model	picture
+1	kc_missinglink_ava	Lil' Ava	charm	rare		weapons/keychains/missinglink/vmdl/kc_missinglink_ava.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_ava_png.vtex_c
+2	kc_missinglink_banana	That's Bananas	charm	mythical		weapons/keychains/missinglink/vmdl/kc_missinglink_banana.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_banana_png.vtex_c
+3	kc_missinglink_cat	Lil' Whiskers	charm	mythical		weapons/keychains/missinglink/vmdl/kc_missinglink_cat.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_cat_png.vtex_c
+4	kc_missinglink_catbeach	Lil' Sandy	charm	mythical		weapons/keychains/missinglink/vmdl/kc_missinglink_catbeach.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_catbeach_png.vtex_c
+5	kc_missinglink_chicken	Chicken Lil'	charm	mythical		weapons/keychains/missinglink/vmdl/kc_missinglink_chicken.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_chicken_png.vtex_c
+6	kc_missinglink_guerilla	Lil' Crass	charm	rare		weapons/keychains/missinglink/vmdl/kc_missinglink_guerilla.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_guerilla_png.vtex_c
+7	kc_missinglink_howl	Hot Howl	charm	ancient		weapons/keychains/missinglink/vmdl/kc_missinglink_howl.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_howl_png.vtex_c
+8	kc_missinglink_kev	Big Kev	charm	rare		weapons/keychains/missinglink/vmdl/kc_missinglink_kev.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_kev_png.vtex_c
+9	kc_missinglink_monster	Lil' Monster	charm	legendary		weapons/keychains/missinglink/vmdl/kc_missinglink_monster.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_monster_png.vtex_c
+10	kc_missinglink_sam_catchup	Hot Sauce	charm	rare		weapons/keychains/missinglink/vmdl/kc_missinglink_sam_catchup.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_sam_catchup_png.vtex_c
+11	kc_missinglink_sam_diamond	Diamond Dog	charm	legendary		weapons/keychains/missinglink/vmdl/kc_missinglink_sam_diamond.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_sam_diamond_png.vtex_c
+12	kc_missinglink_sam_salty	Pinch O' Salt	charm	rare		weapons/keychains/missinglink/vmdl/kc_missinglink_sam_salty.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_sam_salty_png.vtex_c
+13	kc_missinglink_sam_shape	Diner Dog	charm	legendary		weapons/keychains/missinglink/vmdl/kc_missinglink_sam_shape.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_sam_shape_png.vtex_c
+14	kc_missinglink_sam_toile	Lil' Teacup	charm	mythical		weapons/keychains/missinglink/vmdl/kc_missinglink_sam_toile.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_sam_toile_png.vtex_c
+15	kc_missinglink_sas	Lil' SAS	charm	rare		weapons/keychains/missinglink/vmdl/kc_missinglink_sas.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_sas_png.vtex_c
+16	kc_missinglink_wurst	Hot Wurst	charm	ancient		weapons/keychains/missinglink/vmdl/kc_missinglink_wurst.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_wurst_png.vtex_c
+17	kc_wpn_ak_base	Baby's AK	charm	rare		weapons/keychains/weapon_1/vmdl/kc_wpn_ak_base.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_ak_base_png.vtex_c
+18	kc_wpn_ak_jelly	Die-cast AK	charm	mythical		weapons/keychains/weapon_1/vmdl/kc_wpn_ak_jelly.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_ak_jelly_png.vtex_c
+19	kc_wpn_awp_plastic	Pocket AWP	charm	rare		weapons/keychains/weapon_1/vmdl/kc_wpn_awp_plastic.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_awp_plastic_png.vtex_c
+20	kc_wpn_awp_spoon	Titeenium AWP	charm	legendary		weapons/keychains/weapon_1/vmdl/kc_wpn_awp_spoon.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_awp_spoon_png.vtex_c
+21	kc_wpn_ctknife_gold	Baby Karat CT	charm	ancient		weapons/keychains/weapon_1/vmdl/kc_wpn_ctknife_gold.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_ctknife_gold_png.vtex_c
+22	kc_wpn_ctknife_wood	Whittle Knife	charm	rare		weapons/keychains/weapon_1/vmdl/kc_wpn_ctknife_wood.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_ctknife_wood_png.vtex_c
+23	kc_wpn_m4a1s_comic	POP Art	charm	mythical		weapons/keychains/weapon_1/vmdl/kc_wpn_m4a1s_comic.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_m4a1s_comic_png.vtex_c
+24	kc_wpn_m4a1s_ss	Lil' Squirt	charm	legendary		weapons/keychains/weapon_1/vmdl/kc_wpn_m4a1s_ss.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_m4a1s_ss_png.vtex_c
+25	kc_wpn_mac10_glitter	Disco MAC	charm	mythical		weapons/keychains/weapon_1/vmdl/kc_wpn_mac10_glitter.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_mac10_glitter_png.vtex_c
+26	kc_wpn_mac10_tile	Backsplash	charm	rare		weapons/keychains/weapon_1/vmdl/kc_wpn_mac10_tile.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_mac10_tile_png.vtex_c
+27	kc_wpn_tec9_cap	Lil' Cap Gun	charm	rare		weapons/keychains/weapon_1/vmdl/kc_wpn_tec9_cap.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_tec9_cap_png.vtex_c
+28	kc_wpn_tec9_magma	Hot Hands	charm	mythical		weapons/keychains/weapon_1/vmdl/kc_wpn_tec9_magma.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_tec9_magma_png.vtex_c
+29	kc_wpn_tknife_crystal	Semi-Precious	charm	legendary		weapons/keychains/weapon_1/vmdl/kc_wpn_tknife_crystal.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_tknife_crystal_png.vtex_c
+30	kc_wpn_tknife_gold	Baby Karat T	charm	ancient		weapons/keychains/weapon_1/vmdl/kc_wpn_tknife_gold.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_tknife_gold_png.vtex_c
+31	kc_wpn_usp_jewel	Glamour Shot	charm	mythical		weapons/keychains/weapon_1/vmdl/kc_wpn_usp_jewel.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_usp_jewel_png.vtex_c
+32	kc_wpn_usp_yarn	Stitch-Loaded	charm	rare		weapons/keychains/weapon_1/vmdl/kc_wpn_usp_yarn.vmdl	panorama/images/econ/keychains/weapon_1/kc_wpn_usp_yarn_png.vtex_c
+33	kc_missinglink_bigfoot	Lil' Squatch	charm	mythical		weapons/keychains/missinglink/vmdl/kc_missinglink_bigfoot.vmdl	panorama/images/econ/keychains/missinglink/kc_missinglink_bigfoot_png.vtex_c
+36	kc_aus2025	Austin 2025 Highlight	charm	rare		weapons/keychains/aus2025/kc_aus2025.vmdl	panorama/images/econ/keychains/aus2025/kc_aus2025_png.vtex_c
+37	kc_sticker_display_case	Sticker Slab	sticker_slab	common		weapons/keychains/sticker_display_case/kc_sticker_display_case.vmdl	panorama/images/econ/keychains/sticker_display_case/kc_sticker_display_case_png.vtex_c
+38	kc_missinglink_ancientcurse	Lil' Curse	charm	rare		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_ancientcurse_png.vtex_c
+39	kc_missinglink_babyserpent	Lil' Serpent	charm	ancient		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_babyserpent_png.vtex_c
+40	kc_missinglink_basketball	Lil' Baller	charm	rare		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_basketball_png.vtex_c
+41	kc_missinglink_bodybag	Dead Weight	charm	rare		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_bodybag_png.vtex_c
+42	kc_missinglink_cactus	Lil' Prick	charm	legendary		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_cactus_png.vtex_c
+43	kc_missinglink_charmburger	Lil' Buns	charm	mythical		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_charmburger_png.vtex_c
+44	kc_missinglink_cigar	Lil' Smokey	charm	rare		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_cigar_png.vtex_c
+45	kc_missinglink_cthulhu	Lil' Eldritch	charm	ancient		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_cthulhu_png.vtex_c
+46	kc_missinglink_happy	Lil' Happy	charm	legendary		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_happy_png.vtex_c
+47	kc_missinglink_lilhothead	Magmatude	charm	mythical		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_lilhothead_png.vtex_c
+48	kc_missinglink_lillol	Lil' Cackle	charm	rare		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_lillol_png.vtex_c
+49	kc_missinglink_melted	Quick Silver	charm	ancient		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_melted_png.vtex_c
+50	kc_missinglink_pencil	Lil' No. 2	charm	rare		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_pencil_png.vtex_c
+51	kc_missinglink_pinata	Piñatita	charm	legendary		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_pinata_png.vtex_c
+52	kc_missinglink_popsicle	Pocket Pop	charm	mythical		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_popsicle_png.vtex_c
+53	kc_missinglink_sentai	Lil' Hero	charm	legendary		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_sentai_png.vtex_c
+54	kc_missinglink_sillyelephant	Lil' Tusk	charm	rare		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_sillyelephant_png.vtex_c
+55	kc_missinglink_slime	Lil' Goop	charm	mythical		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_slime_png.vtex_c
+56	kc_missinglink_surfsup	Hang Loose	charm	mythical		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_surfsup_png.vtex_c
+57	kc_missinglink_winemaker	Lil' Vino	charm	rare		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_winemaker_png.vtex_c
+58	kc_missinglink_retrovision	Lil' Moments	charm	mythical		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_retrovision_png.vtex_c
+59	kc_missinglink_muteghost	Lil' Boo	charm	ancient		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_muteghost_png.vtex_c
+60	kc_missinglink_lilhatchling	Lil' Chirp	charm	legendary		weapons/keychains/workshop_blanks/kc_missinglink_default.vmdl	panorama/images/econ/keychains/missinglink_community_01/kc_missinglink_lilhatchling_png.vtex_c
+61	kc_db_200iq	Big Brain	charm	mythical		weapons/keychains/drboom/vmdl/kc_db_200iq.vmdl	panorama/images/econ/keychains/drboom/kc_db_200iq_png.vtex_c
+62	kc_db_biomech	Biomech	charm	rare		weapons/keychains/drboom/vmdl/kc_db_biomech.vmdl	panorama/images/econ/keychains/drboom/kc_db_biomech_png.vtex_c
+63	kc_db_hellcat	Splatter Cat	charm	rare		weapons/keychains/drboom/vmdl/kc_db_hellcat.vmdl	panorama/images/econ/keychains/drboom/kc_db_hellcat_png.vtex_c
+64	kc_db_terror	Gritty	charm	rare		weapons/keychains/drboom/vmdl/kc_db_terror.vmdl	panorama/images/econ/keychains/drboom/kc_db_terror_png.vtex_c
+65	kc_db_ugly	Fluffy	charm	rare		weapons/keychains/drboom/vmdl/kc_db_ugly.vmdl	panorama/images/econ/keychains/drboom/kc_db_ugly_png.vtex_c
+66	kc_db_wood	Whittle Guy	charm	rare		weapons/keychains/drboom/vmdl/kc_db_wood.vmdl	panorama/images/econ/keychains/drboom/kc_db_wood_png.vtex_c
+67	kc_db_yinyang	Lil' Zen	charm	rare		weapons/keychains/drboom/vmdl/kc_db_yinyang.vmdl	panorama/images/econ/keychains/drboom/kc_db_yinyang_png.vtex_c
+68	kc_db_aztec	Lil' Facelift	charm	mythical		weapons/keychains/drboom/vmdl/kc_db_aztec.vmdl	panorama/images/econ/keychains/drboom/kc_db_aztec_png.vtex_c
+69	kc_db_bombacat	Lil' Chomper	charm	mythical		weapons/keychains/drboom/vmdl/kc_db_bombacat.vmdl	panorama/images/econ/keychains/drboom/kc_db_bombacat_png.vtex_c
+70	kc_db_clown	Lil' Bloody	charm	mythical		weapons/keychains/drboom/vmdl/kc_db_clown.vmdl	panorama/images/econ/keychains/drboom/kc_db_clown_png.vtex_c
+71	kc_db_dimsum	Lil' Dumplin'	charm	mythical		weapons/keychains/drboom/vmdl/kc_db_dimsum.vmdl	panorama/images/econ/keychains/drboom/kc_db_dimsum_png.vtex_c
+72	kc_db_eviscerate	Bomb Tag	charm	mythical		weapons/keychains/drboom/vmdl/kc_db_eviscerate.vmdl	panorama/images/econ/keychains/drboom/kc_db_eviscerate_png.vtex_c
+73	kc_db_dripfade	Glitter Bomb	charm	ancient		weapons/keychains/drboom/vmdl/kc_db_dripfade.vmdl	panorama/images/econ/keychains/drboom/kc_db_dripfade_png.vtex_c
+74	kc_db_eco	Lil' Eco	charm	legendary		weapons/keychains/drboom/vmdl/kc_db_eco.vmdl	panorama/images/econ/keychains/drboom/kc_db_eco_png.vtex_c
+75	kc_db_eyecritter	Hungry Eyes	charm	legendary		weapons/keychains/drboom/vmdl/kc_db_eyecritter.vmdl	panorama/images/econ/keychains/drboom/kc_db_eyecritter_png.vtex_c
+76	kc_db_occult	Eye of Ball	charm	legendary		weapons/keychains/drboom/vmdl/kc_db_occult.vmdl	panorama/images/econ/keychains/drboom/kc_db_occult_png.vtex_c
+77	kc_db_yeti	Lil' Yeti	charm	legendary		weapons/keychains/drboom/vmdl/kc_db_yeti.vmdl	panorama/images/econ/keychains/drboom/kc_db_yeti_png.vtex_c
+78	kc_db_8ball	8 Ball IGL	charm	ancient		weapons/keychains/drboom/vmdl/kc_db_8ball.vmdl	panorama/images/econ/keychains/drboom/kc_db_8ball_png.vtex_c
+79	kc_db_flash	Flash Bomb	charm	legendary		weapons/keychains/drboom/vmdl/kc_db_flash.vmdl	panorama/images/econ/keychains/drboom/kc_db_flash_png.vtex_c
+80	kc_db_incendiary	Lil' Ferno	charm	ancient		weapons/keychains/drboom/vmdl/kc_db_incendiary.vmdl	panorama/images/econ/keychains/drboom/kc_db_incendiary_png.vtex_c
+81	kc_db_lighter	Butane Buddy	charm	ancient		weapons/keychains/drboom/vmdl/kc_db_lighter.vmdl	panorama/images/econ/keychains/drboom/kc_db_lighter_png.vtex_c
+82	kc_db_drbrian	Dr. Brian	charm	mythical		weapons/keychains/drboom/vmdl/kc_db_drbrian.vmdl	panorama/images/econ/keychains/drboom/kc_db_drbrian_png.vtex_c
+83	kc_bud2025	Budapest 2025 Highlight	charm	rare		weapons/keychains/bud2025/kc_bud2025.vmdl	panorama/images/econ/keychains/bud2025/kc_bud2025_png.vtex_c
+84	kc_cologne2026	Cologne 2026 Highlight	charm	rare		weapons/keychains/cologne2026/kc_cologne2026.vmdl	panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+85	kc_cologne2026_st1ultimatenukejumpkill	ultimate Jump Kill	highlight_reel		cologne2026_st1ultimatenukejumpkill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+86	kc_cologne2026_st1tabsenmirage1v2clutch	tabseN 1v2 Clutch	highlight_reel		cologne2026_st1tabsenmirage1v2clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+87	kc_cologne2026_st1koalainfernoace	koala ACE	highlight_reel		cologne2026_st1koalainfernoace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+88	kc_cologne2026_st1starryancientquadkill	Starry Quad Kill	highlight_reel		cologne2026_st1starryancientquadkill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+89	kc_cologne2026_st1asapinfernoace	asap ACE	highlight_reel		cologne2026_st1asapinfernoace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+90	kc_cologne2026_st1hypexinfernosmokekill	hypex Smoke Kill	highlight_reel		cologne2026_st1hypexinfernosmokekill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+91	kc_cologne2026_st1suspinferno1v3clutch	susp 1v3 Clutch	highlight_reel		cologne2026_st1suspinferno1v3clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+92	kc_cologne2026_st1beastikancientquadkill	beastik Quad Kill	highlight_reel		cologne2026_st1beastikancientquadkill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+93	kc_cologne2026_st1s1zziinferno1v3clutch	s1zzi 1v3 Clutch	highlight_reel		cologne2026_st1s1zziinferno1v3clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+94	kc_cologne2026_st1magnojezdust21v3clutch	Magnojez 1v3 Clutch	highlight_reel		cologne2026_st1magnojezdust21v3clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+95	kc_cologne2026_st2nertzinfernoace	NertZ ACE	highlight_reel		cologne2026_st2nertzinfernoace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+96	kc_cologne2026_st2gizmymirageknifekill	Gizmy Knife Kill	highlight_reel		cologne2026_st2gizmymirageknifekill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+97	kc_cologne2026_st2matysmirageace	MATYS ACE	highlight_reel		cologne2026_st2matysmirageace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+98	kc_cologne2026_st2saffeenuketriplekill	saffee Triple Kill	highlight_reel		cologne2026_st2saffeenuketriplekill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+99	kc_cologne2026_st2gr1ksancient1v3awpclutch	gr1ks 1v3 AWP Clutch	highlight_reel		cologne2026_st2gr1ksancient1v3awpclutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+100	kc_cologne2026_st2kensizordust2acetoadvance	kensizor ACE to Advance	highlight_reel		cologne2026_st2kensizordust2acetoadvance		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+101	kc_cologne2026_st2s1zzioverpassace	s1zzi ACE	highlight_reel		cologne2026_st2s1zzioverpassace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+102	kc_cologne2026_st2venomzeramirage1v3clutch	venomzera 1v3 Clutch	highlight_reel		cologne2026_st2venomzeramirage1v3clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+103	kc_cologne2026_st2donknuke4kwithonetaps	donk 4K with One Taps	highlight_reel		cologne2026_st2donknuke4kwithonetaps		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+104	kc_cologne2026_st2azuwudust2deagleace	AZUWU Deagle ACE	highlight_reel		cologne2026_st2azuwudust2deagleace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+105	kc_cologne2026_st3w0nderfuldust22hp1v4clutch	w0nderful 2 HP 1v4 Clutch	highlight_reel		cologne2026_st3w0nderfuldust22hp1v4clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+106	kc_cologne2026_st3sh1rodust24kwith1v2clutch	sh1ro 4K with 1v2 Clutch	highlight_reel		cologne2026_st3sh1rodust24kwith1v2clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+107	kc_cologne2026_st3magixxanubismultiweaponace	magixx Multi-weapon ACE	highlight_reel		cologne2026_st3magixxanubismultiweaponace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+108	kc_cologne2026_st3ksceratoinferno1v3clutch	KSCERATO 1v3 Clutch	highlight_reel		cologne2026_st3ksceratoinferno1v3clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+109	kc_cologne2026_st3yekindarmiragetriplekill	YEKINDAR Triple Kill	highlight_reel		cologne2026_st3yekindarmiragetriplekill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+110	kc_cologne2026_st3zywoooverpassacewith1v3clutch	ZywOo ACE with 1v3 Clutch	highlight_reel		cologne2026_st3zywoooverpassacewith1v3clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+111	kc_cologne2026_st3dgtoverpasspistolace	dgt Pistol ACE	highlight_reel		cologne2026_st3dgtoverpasspistolace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+112	kc_cologne2026_st3woxicdust21v4clutch	woxic 1v4 Clutch	highlight_reel		cologne2026_st3woxicdust21v4clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+113	kc_cologne2026_st3nikomiragequadkill	NiKo Quad Kill	highlight_reel		cologne2026_st3nikomiragequadkill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+114	kc_cologne2026_st3krabenimirageace	Krabeni ACE	highlight_reel		cologne2026_st3krabenimirageace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+115	kc_cologne2026_qfboombl4nuke1v3clutch	Boombl4 1v3 Clutch	highlight_reel		cologne2026_qfboombl4nuke1v3clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+116	kc_cologne2026_qfsoulflynuke1v2clutch	soulfly 1v2 Clutch	highlight_reel		cologne2026_qfsoulflynuke1v2clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+117	kc_cologne2026_qfsh1romirageace	sh1ro ACE	highlight_reel		cologne2026_qfsh1romirageace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+118	kc_cologne2026_qfmagixxmirage1v4clutch	magixx 1v4 Clutch	highlight_reel		cologne2026_qfmagixxmirage1v4clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+119	kc_cologne2026_qfdonkdust21v2clutch	donk 1v2 Clutch	highlight_reel		cologne2026_qfdonkdust21v2clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+120	kc_cologne2026_qfkyousukeanubis3kills	kyousuke 3 Kills	highlight_reel		cologne2026_qfkyousukeanubis3kills		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+121	kc_cologne2026_qfmeziidust2molotovkill	mezii Molotov Kill	highlight_reel		cologne2026_qfmeziidust2molotovkill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+122	kc_cologne2026_qfyuurihmirage1v4clutch	yuurih 1v4 Clutch	highlight_reel		cologne2026_qfyuurihmirage1v4clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+123	kc_cologne2026_qfhuasopeekoverpassace	HUASOPEEK ACE	highlight_reel		cologne2026_qfhuasopeekoverpassace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+124	kc_cologne2026_qfmaxdust21v2clutch	max 1v2 Clutch	highlight_reel		cologne2026_qfmaxdust21v2clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+125	kc_cologne2026_sfsoulflydust23kills	soulfly 3 Kills	highlight_reel		cologne2026_sfsoulflydust23kills		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+126	kc_cologne2026_sfksceratodust2ace	KSCERATO ACE	highlight_reel		cologne2026_sfksceratodust2ace		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+127	kc_cologne2026_sfyekindardust22kills	YEKINDAR 2 Kills	highlight_reel		cologne2026_sfyekindardust22kills		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+128	kc_cologne2026_sfyekindarnuketriplekill	YEKINDAR 3 Kills	highlight_reel		cologne2026_sfyekindarnuketriplekill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+129	kc_cologne2026_sfksceratonukequadkill	KSCERATO Quad Kill	highlight_reel		cologne2026_sfksceratonukequadkill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+130	kc_cologne2026_sfkyousukeanubistriplekill	kyousuke Triple Kill	highlight_reel		cologne2026_sfkyousukeanubistriplekill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+131	kc_cologne2026_sfsh1roanubisquadkill	sh1ro Quad Kill	highlight_reel		cologne2026_sfsh1roanubisquadkill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+132	kc_cologne2026_sftesesdust21v2clutch	TeSeS 1v2 Clutch	highlight_reel		cologne2026_sftesesdust21v2clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+133	kc_cologne2026_sfkarriganmirage4kills	karrigan 4 Kills	highlight_reel		cologne2026_sfkarriganmirage4kills		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+134	kc_cologne2026_sfmagixxmirage4kills	magixx 4 Kills	highlight_reel		cologne2026_sfmagixxmirage4kills		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+135	kc_cologne2026_gffalconsteamentrance	Falcons Team Entrance	highlight_reel		cologne2026_gffalconsteamentrance		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+136	kc_cologne2026_gffuriateamentrance	FURIA Team Entrance	highlight_reel		cologne2026_gffuriateamentrance		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+137	kc_cologne2026_gffallenmiragequadkill	FalleN Quad Kill	highlight_reel		cologne2026_gffallenmiragequadkill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+138	kc_cologne2026_gfm0nesyanubis4kills	m0NESY 4 Kills	highlight_reel		cologne2026_gfm0nesyanubis4kills		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+139	kc_cologne2026_gfm0nesyanubis3killswith1v2clutch	m0NESY 3 Kills with 1v2 Clutch	highlight_reel		cologne2026_gfm0nesyanubis3killswith1v2clutch		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+140	kc_cologne2026_gfkyousukeinferno4kills	kyousuke 4 Kills	highlight_reel		cologne2026_gfkyousukeinferno4kills		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+141	kc_cologne2026_gfkarriganinferno3kills	karrigan 3 Kills	highlight_reel		cologne2026_gfkarriganinferno3kills		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+142	kc_cologne2026_gfnikoinfernotriplekill	NiKo Triple Kill	highlight_reel		cologne2026_gfnikoinfernotriplekill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+143	kc_cologne2026_gfkarriganinfernodoublekill	karrigan Double Kill	highlight_reel		cologne2026_gfkarriganinfernodoublekill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+144	kc_cologne2026_gfm0nesyinfernomajorwinningkill	m0NESY Major-winning Kill	highlight_reel		cologne2026_gfm0nesyinfernomajorwinningkill		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
+145	kc_cologne2026_gffalconstrophyliftingmoment	Falcons Trophy-lifting Moment	highlight_reel		cologne2026_gffalconstrophyliftingmoment		panorama/images/econ/keychains/cologne2026/kc_cologne2026_png.vtex_c
