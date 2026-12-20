@@ -34,9 +34,9 @@ items on the players.<br>Everything is free. No real money, no deposits, no cash
 | Made-up skins: any finish on any gun | Money for kills, bonuses for rank, night, activity, Discord |
 | Store, market between players, Trade Up, gifts | Drops at the end of the match, Care Package on a rank up |
 | Trade offers, answered in the game with `!yes` / `!no` | Ranks 1 - 40 with the Service Medal at 40 |
-| Daily activity goals, invite codes, coupons | Graffiti on the wall with the player's own picture |
+| Daily activity goals, invite codes, coupons | Graffiti on the wall, with the item the player equipped |
 | Discord bot and cards, Steam group bonus | Many game servers on one database |
-| Admin panel, 20 languages | Works on when the database is away, nothing is lost |
+| Admin panel, 20 languages | Payments wait on the disk when the database is away |
 
 The full list: [docs/FEATURES.md](docs/FEATURES.md).
 
@@ -89,8 +89,8 @@ sudo bash UCOWebsite/deploy/install.sh https://uco.example.com uco              
 
 Open an [issue](../../issues) with the version, what you did and the debug log (how to switch it on:
 [docs/INSTALL.md](docs/INSTALL.md#when-something-does-not-work)). **Never post `config.php`, `UCOLoader.json` or a log with
-a password, token or webhook address in it.** A security hole: please use
-[a private report](../../security/advisories/new), see [SECURITY.md](SECURITY.md).
+a password, token or webhook address in it.** A security hole: no details
+in public please, see [SECURITY.md](SECURITY.md).
 
 ## Who made it
 

@@ -31,7 +31,7 @@ nginx must be 1.25.1 or newer (`nginx -v`). MariaDB must listen on this machine 
 ## 3. The code and the pictures
 
 The repository has no game pictures, they belong to Valve. This makes them from your own server files (about 20,000
-pictures, 470 MB; it can take an hour on a small server, and it can be stopped and started again):
+pictures, 470 MB; 18 minutes on a normal PC, longer on a small server. It can be stopped and started again):
 
 ```bash
 git clone https://github.com/milan02shift/UltimateCaseOpening-CS2.git
