@@ -6,5 +6,4 @@
 [docs/INSTALL.md](https://github.com/milan02shift/UltimateCaseOpening-CS2/blob/main/docs/INSTALL.md). The website is not in
 the zip, it comes from the repository.
 
-Licence: GPL-3.0, the text is in the zip (`addons/counterstrikesharp/plugins/UCOLoader/LICENSE`). `v0.2.46-1` is the same plugin as
-`v0.2.46`, only with the licence in the zip.
+Licence: GPL-3.0, the text is in the zip (`addons/counterstrikesharp/plugins/UCOLoader/LICENSE`).
