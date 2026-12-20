@@ -99,4 +99,10 @@ in public please, see [SECURITY.md](SECURITY.md).
 
 Other people's work that is used here: [CREDITS.md](CREDITS.md).
 
-**Licence:** not chosen yet, it will be written here.
+## Licence
+
+[GPL-3.0](LICENSE), copyright (C) 2026 mln&Clody. You may use, change and share it. Whoever gives a changed version to others must give
+them its source code too, under the same licence. There is no warranty.
+
+This is for our own code, version 0.2.46 included. Other people's parts keep their own licences ([CREDITS.md](CREDITS.md)), and
+everything that comes from the game belongs to Valve.

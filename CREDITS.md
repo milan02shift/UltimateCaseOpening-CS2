@@ -1,5 +1,7 @@
 # Other people's work
 
+Our own code is under [GPL-3.0](LICENSE). These parts keep their own licences:
+
 | What | Where | Licence |
 |---|---|---|
 | [CounterStrikeSharp](https://github.com/roflmuffin/CounterStrikeSharp) | API of the plugin (not included) | GPL-3.0; plugins may also be MIT |
